@@ -6,7 +6,7 @@ import {
 } from "@freed/shared";
 
 const GITHUB_RELEASES_URL =
-  "https://api.github.com/repos/freed-project/freed/releases?per_page=100";
+  "https://api.github.com/repos/terran-labs/freed/releases?per_page=100";
 
 type GitHubAsset = {
   name: string;

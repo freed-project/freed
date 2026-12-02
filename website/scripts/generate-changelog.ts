@@ -171,7 +171,7 @@ function releaseFromLocalArtifact(
 
 async function fetchChangelog(): Promise<ParsedRelease[]> {
   const releases = await fetchJson<GitHubRelease[]>(
-    "https://api.github.com/repos/freed-project/freed/releases?per_page=100",
+    "https://api.github.com/repos/terran-labs/freed/releases?per_page=100",
   );
   const publishedReleases = normalizeGitHubReleases(releases);
   const releaseMap = new Map(releases.map((release) => [release.tag_name, release]));

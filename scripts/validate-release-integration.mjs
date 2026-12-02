@@ -50,7 +50,7 @@ export async function validateReleaseIntegration(options = {}, dependencies) {
   if (git(["status", "--porcelain"], options.cwd ?? process.cwd())) {
     throw new Error("Release integration reuse requires a clean worktree.");
   }
-  const repository = process.env.GITHUB_REPOSITORY || "freed-project/freed";
+  const repository = process.env.GITHUB_REPOSITORY || "terran-labs/freed";
   let sha;
   try {
     sha = resolveIntegrationSource(options);

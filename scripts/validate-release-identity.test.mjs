@@ -54,7 +54,7 @@ test("git ancestry uses the authenticated server graph after CI local probes fai
     if (args[0] === "remote") {
       return {
         status: 0,
-        stdout: "https://github.com/freed-project/freed.git\n",
+        stdout: "https://github.com/terran-labs/freed.git\n",
         stderr: "",
       };
     }
@@ -64,7 +64,7 @@ test("git ancestry uses the authenticated server graph after CI local probes fai
   const isAncestor = gitIsAncestor("/tmp", fromRef, toRef, spawn, {
     environment: {
       GITHUB_ACTIONS: "true",
-      GITHUB_REPOSITORY: "freed-project/freed",
+      GITHUB_REPOSITORY: "terran-labs/freed",
       GH_TOKEN: "fixture-token",
     },
     remoteIsAncestor: (request) => {
@@ -74,7 +74,7 @@ test("git ancestry uses the authenticated server graph after CI local probes fai
   });
 
   assert.equal(isAncestor, true);
-  assert.equal(comparison.repository, "freed-project/freed");
+  assert.equal(comparison.repository, "terran-labs/freed");
   assert.equal(comparison.fromRef, fromRef);
   assert.equal(comparison.toRef, toRef);
 });

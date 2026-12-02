@@ -12,7 +12,7 @@ import {
 import { resolveGitHubCli } from "./lib/github-tooling.mjs";
 
 export function parseArgs(argv) {
-  let repo = "freed-project/freed";
+  let repo = "terran-labs/freed";
   for (let index = 0; index < argv.length; index += 1) {
     const arg = argv[index];
     if (arg === "--repo") repo = argv[++index];

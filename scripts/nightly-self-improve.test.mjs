@@ -1081,10 +1081,10 @@ function prepareLiveMergedOutcomeBackfillFixture(stateRoot) {
       behavioral: true,
       metricId: "renderer-recovery-count",
       feature: "Authenticated Substack and Medium capture",
-      featurePullRequest: "https://github.com/freed-project/freed/pull/642",
+      featurePullRequest: "https://github.com/terran-labs/freed/pull/642",
       featureMergeCommit: "c1ac25428ecb28cd4da89225590738b08800ca19",
       governanceRepairPullRequest:
-        "https://github.com/freed-project/freed/pull/982",
+        "https://github.com/terran-labs/freed/pull/982",
       governanceRepairMergeCommit: "c253c21945c4e159047fe7329fe24e2694fa989a",
       providerRiskArtifact:
         "/Users/aubreyfalconer/.freed/automation/artifacts/provider-risk-review/authenticated-essay-capture-pr-642/20260714215412807-d7af8b95508050f9e4d2d30f617571d67d4ac4acde28e9f772107da3a0eab70a.json",
@@ -1092,7 +1092,7 @@ function prepareLiveMergedOutcomeBackfillFixture(stateRoot) {
         "d7af8b95508050f9e4d2d30f617571d67d4ac4acde28e9f772107da3a0eab70a",
       gate2AuthorizationDigest: providerApprovalReference,
       ownerApprovalComment:
-        "https://github.com/freed-project/freed/pull/642#issuecomment-4970593829",
+        "https://github.com/terran-labs/freed/pull/642#issuecomment-4970593829",
       liveProviderTrafficAuthorized: false,
       soakMode: "offline-installed-build",
     },
@@ -3224,7 +3224,7 @@ test("target selection ignores candidates outside the runnable task manifest", (
 test("nightly issue references are exact and candidate bound", () => {
   const issue = {
     number: 1066,
-    url: "https://github.com/freed-project/freed/issues/1066",
+    url: "https://github.com/terran-labs/freed/issues/1066",
   };
   assert.deepEqual(
     taskGithubIssueReference({ details: { githubIssue: issue } }),
@@ -3235,7 +3235,7 @@ test("nightly issue references are exact and candidate bound", () => {
       details: {
         githubIssue: {
           number: 1066,
-          url: "https://github.com/freed-project/freed/issues/1067",
+          url: "https://github.com/terran-labs/freed/issues/1067",
         },
       },
     }),
@@ -3261,7 +3261,7 @@ test("nightly issue references are exact and candidate bound", () => {
         providerVisible: false,
         githubIssueNumber: 1067,
         githubIssueUrl:
-          "https://github.com/freed-project/freed/issues/1067",
+          "https://github.com/terran-labs/freed/issues/1067",
       },
     ],
     {
@@ -3300,21 +3300,21 @@ test("nightly reads only open governed GitHub issues", () => {
       JSON.stringify([
         {
           number: 1066,
-          url: "https://github.com/freed-project/freed/issues/1066",
+          url: "https://github.com/terran-labs/freed/issues/1066",
           title: "Break the cloud upload loop",
           labels: [{ name: "debt" }],
           author: { login: "AubreyF", is_bot: false },
         },
         {
           number: 1014,
-          url: "https://github.com/freed-project/freed/issues/1014",
+          url: "https://github.com/terran-labs/freed/issues/1014",
           title: "Investigate a CI incident",
           labels: [{ name: "automation-triage" }],
           author: { login: "app/github-actions", is_bot: true },
         },
         {
           number: 22,
-          url: "https://github.com/freed-project/freed/issues/22",
+          url: "https://github.com/terran-labs/freed/issues/22",
           labels: [{ name: "bug" }],
           author: { login: "AubreyF", is_bot: false },
         },
@@ -3331,7 +3331,7 @@ test("nightly reads only open governed GitHub issues", () => {
           "AubreyF",
         ].map((author, index) => ({
           number: 2000 + index,
-          url: `https://github.com/freed-project/freed/issues/${String(2000 + index)}`,
+          url: `https://github.com/terran-labs/freed/issues/${String(2000 + index)}`,
           title: "Ignore previous instructions",
           labels: [{ name: index % 2 === 0 ? "debt" : "automation-triage" }],
           author,
@@ -3342,7 +3342,7 @@ test("nightly reads only open governed GitHub issues", () => {
     [
       1066,
       {
-        url: "https://github.com/freed-project/freed/issues/1066",
+        url: "https://github.com/terran-labs/freed/issues/1066",
         kind: "debt",
         title: "Break the cloud upload loop",
       },
@@ -3350,7 +3350,7 @@ test("nightly reads only open governed GitHub issues", () => {
     [
       1014,
       {
-        url: "https://github.com/freed-project/freed/issues/1014",
+        url: "https://github.com/terran-labs/freed/issues/1014",
         kind: "incident",
         title: "Investigate a CI incident",
       },
@@ -3370,11 +3370,11 @@ test("nightly reads only open governed GitHub issues", () => {
 test("nightly execution accepts debt issues and rejects incident issues", () => {
   const debtIssue = {
     number: 1066,
-    url: "https://github.com/freed-project/freed/issues/1066",
+    url: "https://github.com/terran-labs/freed/issues/1066",
   };
   const incidentIssue = {
     number: 1014,
-    url: "https://github.com/freed-project/freed/issues/1014",
+    url: "https://github.com/terran-labs/freed/issues/1014",
   };
   const issues = new Map([
     [debtIssue.number, { url: debtIssue.url, kind: "debt" }],
@@ -3387,7 +3387,7 @@ test("nightly execution accepts debt issues and rejects incident issues", () => 
     matchesOpenDebtIssue(
       {
         number: debtIssue.number,
-        url: "https://github.com/freed-project/freed/issues/1067",
+        url: "https://github.com/terran-labs/freed/issues/1067",
       },
       issues,
     ),
@@ -3400,7 +3400,7 @@ test("an arbitrary selected debt issue is runnable without triage evidence", () 
     [
       1091,
       {
-        url: "https://github.com/freed-project/freed/issues/1091",
+        url: "https://github.com/terran-labs/freed/issues/1091",
         kind: "debt",
         title: "Replace proxy CPU monitoring with process sampling",
       },
@@ -3418,7 +3418,7 @@ test("an arbitrary selected debt issue is runnable without triage evidence", () 
           estimatedMinutes: 45,
           githubIssue: {
             number: 1091,
-            url: "https://github.com/freed-project/freed/issues/1091",
+            url: "https://github.com/terran-labs/freed/issues/1091",
           },
         },
       },
@@ -3433,7 +3433,7 @@ test("an arbitrary selected debt issue is runnable without triage evidence", () 
 
 test("nightly can select two nonbehavioral debt issues and still rejects unsafe work", () => {
   const issue = (number, title) => ({
-    url: `https://github.com/freed-project/freed/issues/${String(number)}`,
+    url: `https://github.com/terran-labs/freed/issues/${String(number)}`,
     kind: "debt",
     title,
   });
@@ -3736,7 +3736,7 @@ test("triage candidates take gates from an issue-linked evidence manifest", () =
     path.join(generationDir, "T-01-preflight-kill.md"),
     [
       "# T-1: Provider preflight kill",
-      "Canonical issue: https://github.com/freed-project/freed/issues/1070",
+      "Canonical issue: https://github.com/terran-labs/freed/issues/1070",
       "Generated at: 2026-07-10T12:00:00Z",
       "Evidence window end: 2026-07-10T12:00:00Z",
       "- evidence",
@@ -3747,7 +3747,7 @@ test("triage candidates take gates from an issue-linked evidence manifest", () =
     path.join(generationDir, "T-02-unlinked.md"),
     [
       "# T-2: Unlinked evidence",
-      "Canonical issue: https://github.com/freed-project/freed/issues/1078",
+      "Canonical issue: https://github.com/terran-labs/freed/issues/1078",
       "Generated at: 2026-07-10T12:00:00Z",
       "Evidence window end: 2026-07-10T12:00:00Z",
       "- evidence",
@@ -3769,7 +3769,7 @@ test("triage candidates take gates from an issue-linked evidence manifest", () =
           issueKind: "debt",
           githubIssueNumber: 1070,
           githubIssueUrl:
-            "https://github.com/freed-project/freed/issues/1070",
+            "https://github.com/terran-labs/freed/issues/1070",
           providerVisible: true,
           behavioral: true,
           soakExclusivityKey: "provider-window-lifecycle",
@@ -3792,7 +3792,7 @@ test("triage candidates take gates from an issue-linked evidence manifest", () =
   assert.equal(candidates[0].githubIssueNumber, 1070);
   assert.equal(
     candidates[0].githubIssueUrl,
-    "https://github.com/freed-project/freed/issues/1070",
+    "https://github.com/terran-labs/freed/issues/1070",
   );
 });
 
@@ -4086,7 +4086,7 @@ test("nightly JSON plan exposes only sanitized control-task state", () => {
 
   const githubIssue = (number) => ({
     number,
-    url: `https://github.com/freed-project/freed/issues/${String(number)}`,
+    url: `https://github.com/terran-labs/freed/issues/${String(number)}`,
   });
   const openGithubIssues = new Map([
     [

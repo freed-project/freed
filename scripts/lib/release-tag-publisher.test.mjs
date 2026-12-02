@@ -19,7 +19,7 @@ function fixture() {
     schemaVersion: 1,
     purpose: "freed-release-tag-publisher-binding",
     status: "active",
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     appId: 123456,
     appSlug: "freed-release-publisher",
     publisherPath: "/Library/Application Support/Freed/release-tag-publisher",
@@ -45,28 +45,28 @@ function installationAttestation() {
   return {
     schemaVersion: 1,
     purpose: "freed-release-tag-publisher-installation-readiness",
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     appId: 123456,
     appSlug: "freed-release-publisher",
     appName: "Freed Release Publisher",
     appExternalUrl: "https://freed.wtf",
-    appOwnerLogin: "freed-project",
+    appOwnerLogin: "terran-labs",
     appOwnerType: "Organization",
     appPermissions: { contents: "write", metadata: "read" },
     appEvents: [],
     installationId: 42,
-    accountLogin: "freed-project",
+    accountLogin: "terran-labs",
     accountType: "Organization",
     repositorySelection: "selected",
     permissions: { contents: "write", metadata: "read" },
-    repositories: ["freed-project/freed"],
+    repositories: ["terran-labs/freed"],
   };
 }
 
 test("installation readiness accepts only the exact dedicated App scope", () => {
   const attestation = installationAttestation();
   const expected = {
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     releaseAppId: 123456,
     releaseAppSlug: "freed-release-publisher",
   };
@@ -75,7 +75,7 @@ test("installation readiness accepts only the exact dedicated App scope", () => 
     { ready: true, installationId: 42, attestation },
   );
   for (const invalid of [
-    { ...attestation, repositories: ["freed-project/other"] },
+    { ...attestation, repositories: ["terran-labs/other"] },
     {
       ...attestation,
       permissions: { contents: "write", metadata: "read", actions: "read" },
@@ -123,7 +123,7 @@ test("publisher readiness accepts only the exact pinned native contract", () => 
 
 test("native installation verification uses only the pinned App identity", () => {
   const binding = {
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     appId: 123456,
     appSlug: "freed-release-publisher",
     publisherPath: "/trusted/release-tag-publisher",
@@ -139,7 +139,7 @@ test("native installation verification uses only the pinned App identity", () =>
   assert.deepEqual(calls[0].args, [
     "verify-installation",
     "--repo",
-    "freed-project/freed",
+    "terran-labs/freed",
     "--app-id",
     "123456",
     "--app-slug",

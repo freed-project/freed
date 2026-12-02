@@ -711,7 +711,7 @@ const phases: Phase[] = [
       "Marketing site, QR gallery, monorepo, Automerge schema, CI/CD, public legal docs with download clickwrap, and a protected newsletter signup flow.",
     status: "complete",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-1-FOUNDATION.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-1-FOUNDATION.md",
   },
   {
     number: 2,
@@ -720,7 +720,7 @@ const phases: Phase[] = [
       "RSS and X capture complete. Freed Markdown import/export, batch library management.",
     status: "complete",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-2-CAPTURE-SKILLS.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-2-CAPTURE-SKILLS.md",
   },
   {
     number: 3,
@@ -729,7 +729,7 @@ const phases: Phase[] = [
       "Save any URL from Freed Desktop or mobile. Full offline reading with layered content cache, saved-item pinning, post-save reader handoff, on-demand reader hydration, AI summarization, and tag navigation.",
     status: "complete",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-3-SAVE-FOR-LATER.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-3-SAVE-FOR-LATER.md",
   },
   {
     number: 4,
@@ -738,7 +738,7 @@ const phases: Phase[] = [
       "Local relay and Google Drive sync are working, with server-proxied Google token exchange, a production proxy fallback for Freed Desktop builds, dev and preview PWA callback relay, appDataFolder Drive polling, durable Google OAuth refresh, recoverable Google Contacts token-refresh failures, initial Drive download recovery after token refresh, merged-upload local convergence, destructive Automerge merge blocking, PWA local-change Drive uploads, document-init-gated PWA cloud startup, mobile-safe Drive upload bodies, cloud health diagnostics, visible transfer diagnostics, manual Drive sync in Freed Desktop and PWA Settings, recent activity timelines, retry and reconnect actions, debug charts, the timed no-cloud-sync launch banner, and desktop snapshot restore. Dropbox remains gated while its provider work finishes, and iCloud remains the open item.",
     status: "current",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-4-SYNC.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-4-SYNC.md",
   },
   {
     number: 5,
@@ -748,7 +748,7 @@ const phases: Phase[] = [
     status: "current",
     priority: true,
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-5-DESKTOP.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-5-DESKTOP.md",
   },
   {
     number: 6,
@@ -757,7 +757,7 @@ const phases: Phase[] = [
       "Primary mobile surface with first-run legal gating, URL-backed view state, pinned saved-reader caching, warmed offline article plus image caching, local offline cache modes, status-only source settings for synced Feeds, social providers, and Google Contacts while Freed Desktop owns setup, visible cloud sync diagnostics in Settings with manual Drive sync, pending-upload explanations, recent activity, local-change Drive uploads when no LAN relay is connected, document-init-gated Drive and relay resume, compact stacked mobile settings, balanced mobile toolbar controls, viewport-fixed reader action menus, homescreen install prompts for browser and iOS Safari flows, public-safe bug reporting with clearer private bundle controls, and switchable production or dev update channels across `app.freed.wtf` and the `dev` branch lane at `dev-app.freed.wtf`.",
     status: "complete",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-6-PWA.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-6-PWA.md",
   },
   {
     number: 7,
@@ -766,7 +766,7 @@ const phases: Phase[] = [
       "Facebook and Instagram integrated via Tauri WebView scraping, with suggested-post filtering, long-text expansion, source-level post and story filters, stricter Instagram story viewer validation, hardened playable story capture, Instagram media-key duplicate repair, same-platform story duplicate repair, silent background media guarding, serialized background scraper sessions, shared memory-preflight backoff across social providers, transient memory-pressure health recovery, memory-aware scrape pass planning, a local social scrape optimization loop, filtered Facebook group controls with stored-name repair, ID-tail fallback labels, rendered-card title extraction, missing-name page hydration with row-level progress, single-group leave verification, explicit risk-gated joined-groups refresh, provider health summaries, Meta export import, a permanent local archive for the user's own media, a gated Story Wall settings section grouped with AI, media-backed previews, live style controls, Instagram archive export guidance, GitHub Pages publishing, explicit reply links plus beta inline reply loading for X, Facebook, and Instagram reader posts, private story reply states, and smart backoff when sync looks rate-limited.",
     status: "current",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-7-SOCIAL-CAPTURE.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-7-SOCIAL-CAPTURE.md",
   },
   {
     number: 8,
@@ -775,7 +775,7 @@ const phases: Phase[] = [
       "A people CRM with a canonical Person plus Account identity graph, a summary-backed Friends graph atlas with capped visible nodes, worker-built level-of-detail tiers, a theme-aware Three.js starfield renderer, provider nebula and ring constellations, Troika billboard labels, transform-only pan and pinch, confirmed friend stars closer to the camera, provisional human identities in the middle field, linked channels packed into tight fields around people with short bright connectors, unlinked channels around the edge, RSS treated as a normal provider island, followed social channels searchable by name or handle from the primary feed search with profile commands for Friends, Map, and relationship promotion, context-menu pinning and account linking through a searchable person picker, expanded showcase and stress sample graphs with future-dated map fixtures, Google Contacts imports in Freed Desktop that create friend people by default, server-proxied refreshable Google credentials for long-running Contacts sync, PWA status visibility for synced contacts, suggestion-only same-person review across platforms, AI-ranked suggested friends from local identity and content signals, Followed, Friends, and Fam relationship controls over the existing care-level model, a full-canvas Friends starfield that fills under the primary app sidebar while fitting content to the visible workspace, a collapsible desktop details rail with a compact floating selection card when the rail is closed plus click-off dismissal on empty graph space, workspace-native pinch zoom that stays inside the graph on Safari, and a mobile `Details` mode in the shared toolbar while the map resolves identity through linked accounts with unified header identity controls plus an always-visible lower-left time range slider, handle-following labels, and `all time`, `today`, and `last week` presets for historical, current, and future location windows.",
     status: "current",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-8-FRIENDS.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-8-FRIENDS.md",
   },
   {
     number: 9,
@@ -784,7 +784,7 @@ const phases: Phase[] = [
       "Chrome, Firefox, and Safari extensions. Quick saves and Ulysses mode.",
     status: "upcoming",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-9-BROWSER-EXTENSION.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-9-BROWSER-EXTENSION.md",
   },
   {
     number: 10,
@@ -793,7 +793,7 @@ const phases: Phase[] = [
       "Onboarding, statistics, global animation controls, configurable keyboard shortcuts including the Freed Desktop Save Content shortcut and post-save reader handoff, expanded local content signals with Desktop and PWA backfill, inclusive saved feed filter presets, compact event extraction, local semantic enrichment for friend suggestions, Freed Desktop AI provider settings, Light, Balanced, and Pro Integrated AI packs with semantic scan health, PWA settings that omit non-runnable AI controls, plugin API, community infrastructure, duplicate-aware nightly improvement planning with learned closeout, typed preflight actions, provider-visible peer guards, dev-branch context checks, unattended app-interaction continuation rules, fresh soak quality gates, self-repairing soak evidence, and deeper crash recovery hardening.",
     status: "upcoming",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-10-POLISH.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-10-POLISH.md",
   },
   {
     number: 11,
@@ -802,7 +802,7 @@ const phases: Phase[] = [
       'Headless capture for power users via OpenClaw CLI. Plus bidirectional Omi wearable integration: say "Hey Freed" to save a voice note, and your reading activity enriches Omi\'s memory.',
     status: "upcoming",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-11-OPENCLAW.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-11-OPENCLAW.md",
   },
   {
     number: 12,
@@ -811,7 +811,7 @@ const phases: Phase[] = [
       "LinkedIn is in, including matching desktop scraper window controls, silent background media guarding, and the shared provider health and pause-state surfaces. Next up: Mozi for social planning, then TikTok, Threads, Bluesky, Reddit, and YouTube.",
     status: "current",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-12-ADDITIONAL-PLATFORMS.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-12-ADDITIONAL-PLATFORMS.md",
   },
   {
     number: 13,
@@ -820,7 +820,7 @@ const phases: Phase[] = [
       "Compose and publish through your own site. Complete the sovereignty loop.",
     status: "upcoming",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-13-POSSE.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-13-POSSE.md",
   },
 ];
 
@@ -1012,7 +1012,7 @@ export default function RoadmapContent() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="https://github.com/freed-project/freed"
+              href="https://github.com/terran-labs/freed"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-secondary"

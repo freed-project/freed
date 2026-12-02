@@ -248,7 +248,7 @@ test("bootstrap lockdown performs one ruleset POST without App provisioning", (t
     ghPath,
     `#!/bin/sh
 printf '%s\n' "$*" >> "$FAKE_GH_LOG"
-if [ "$*" = "api repos/freed-project/freed/rulesets" ]; then
+if [ "$*" = "api repos/terran-labs/freed/rulesets" ]; then
   printf '[]'
 else
   printf '{}'
@@ -431,21 +431,21 @@ test("release tag activation verifies the exact App installation and repository"
   const installationReadiness = {
     schemaVersion: 1,
     purpose: "freed-release-tag-publisher-installation-readiness",
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     appId: 123456,
     appSlug: "freed-release-publisher",
     appName: "Freed Release Publisher",
     appExternalUrl: "https://freed.wtf",
-    appOwnerLogin: "freed-project",
+    appOwnerLogin: "terran-labs",
     appOwnerType: "Organization",
     appPermissions: { contents: "write", metadata: "read" },
     appEvents: [],
     installationId: 42,
-    accountLogin: "freed-project",
+    accountLogin: "terran-labs",
     accountType: "Organization",
     repositorySelection: "selected",
     permissions: { contents: "write", metadata: "read" },
-    repositories: ["freed-project/freed"],
+    repositories: ["terran-labs/freed"],
   };
   const input = {
     installations: [
@@ -453,7 +453,7 @@ test("release tag activation verifies the exact App installation and repository"
         id: 42,
         app_id: 123456,
         app_slug: "freed-release-publisher",
-        account: { login: "freed-project", type: "Organization" },
+        account: { login: "terran-labs", type: "Organization" },
         target_type: "Organization",
         repository_selection: "selected",
         permissions: { contents: "write", metadata: "read" },
@@ -465,7 +465,7 @@ test("release tag activation verifies the exact App installation and repository"
     releaseAppId: 123456,
     releaseAppSlug: "freed-release-publisher",
     publisherDigest: "a".repeat(64),
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
   };
   assert.deepEqual(verifyReleaseAppReadiness(input), {
     ready: true,
@@ -511,7 +511,7 @@ test("release tag activation verifies the exact App installation and repository"
             id: 42,
             app_id: 123456,
             app_slug: "freed-release-publisher",
-            account: { login: "freed-project", type: "Organization" },
+            account: { login: "terran-labs", type: "Organization" },
             target_type: "Organization",
             repository_selection: "selected",
             permissions: { contents: "read", metadata: "read" },
@@ -530,7 +530,7 @@ test("release tag activation verifies the exact App installation and repository"
             id: 42,
             app_id: 123456,
             app_slug: "freed-release-publisher",
-            account: { login: "freed-project", type: "Organization" },
+            account: { login: "terran-labs", type: "Organization" },
             target_type: "Organization",
             repository_selection: "selected",
             permissions: { contents: "write", metadata: "read" },
@@ -548,31 +548,31 @@ test("release activation uses organization installation evidence and never user 
   const installationReadiness = {
     schemaVersion: 1,
     purpose: "freed-release-tag-publisher-installation-readiness",
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     appId: 123456,
     appSlug: "freed-release-publisher",
     appName: "Freed Release Publisher",
     appExternalUrl: "https://freed.wtf",
-    appOwnerLogin: "freed-project",
+    appOwnerLogin: "terran-labs",
     appOwnerType: "Organization",
     appPermissions: { contents: "write", metadata: "read" },
     appEvents: [],
     installationId: 42,
-    accountLogin: "freed-project",
+    accountLogin: "terran-labs",
     accountType: "Organization",
     repositorySelection: "selected",
     permissions: { contents: "write", metadata: "read" },
-    repositories: ["freed-project/freed"],
+    repositories: ["terran-labs/freed"],
   };
   const result = findReleaseAppReadinessEvidence(
-    "freed-project/freed",
+    "terran-labs/freed",
     123456,
     "freed-release-publisher",
     installationReadiness,
     {
       exec(file, args) {
         calls.push([file, ...args]);
-        if (args[1] === "orgs/freed-project/installations?per_page=100") {
+        if (args[1] === "orgs/terran-labs/installations?per_page=100") {
           return JSON.stringify({
             installations: [
               {
@@ -580,7 +580,7 @@ test("release activation uses organization installation evidence and never user 
                 app_id: 123456,
                 app_slug: "freed-release-publisher",
                 account: {
-                  login: "freed-project",
+                  login: "terran-labs",
                   type: "Organization",
                 },
                 target_type: "Organization",
@@ -607,7 +607,7 @@ test("release activation uses organization installation evidence and never user 
   );
   assert.equal(
     calls.some((call) =>
-      call.join(" ").includes("orgs/freed-project/installations?per_page=100"),
+      call.join(" ").includes("orgs/terran-labs/installations?per_page=100"),
     ),
     true,
   );

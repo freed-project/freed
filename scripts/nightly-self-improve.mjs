@@ -4461,7 +4461,7 @@ export function loadTriageCandidates(
       !Number.isInteger(manifestCandidate.githubIssueNumber) ||
       manifestCandidate.githubIssueNumber <= 0 ||
       manifestCandidate.githubIssueUrl !==
-        `https://github.com/freed-project/freed/issues/${String(manifestCandidate.githubIssueNumber)}` ||
+        `https://github.com/terran-labs/freed/issues/${String(manifestCandidate.githubIssueNumber)}` ||
       !/^[0-9a-f]{64}$/.test(
         String(manifestCandidate.evidenceFingerprint ?? ""),
       )
@@ -4510,7 +4510,7 @@ export function readOpenGovernedGithubIssues({ exec = execFileSync } = {}) {
           "issue",
           "list",
           "--repo",
-          "freed-project/freed",
+          "terran-labs/freed",
           "--state",
           "open",
           "--limit",
@@ -4549,7 +4549,7 @@ export function readOpenGovernedGithubIssues({ exec = execFileSync } = {}) {
       !Number.isInteger(issue.number) ||
       issue.number <= 0 ||
       issue.url !==
-        `https://github.com/freed-project/freed/issues/${String(issue.number)}`
+        `https://github.com/terran-labs/freed/issues/${String(issue.number)}`
     ) {
       throw new Error("Open GitHub issue state contains an invalid identity.");
     }
@@ -5272,7 +5272,7 @@ export function taskGithubIssueReference(task) {
     !Number.isInteger(number) ||
     number <= 0 ||
     url !==
-      `https://github.com/freed-project/freed/issues/${String(number)}`
+      `https://github.com/terran-labs/freed/issues/${String(number)}`
   ) {
     return null;
   }

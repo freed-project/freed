@@ -190,7 +190,7 @@ export default function Navigation() {
       )}
 
       <a
-        href="https://github.com/freed-project/freed"
+        href="https://github.com/terran-labs/freed"
         target="_blank"
         rel="noopener noreferrer"
         className="text-sm font-medium text-text-secondary hover:text-text-primary transition-colors"
@@ -371,7 +371,7 @@ export default function Navigation() {
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.2, duration: 0.15 }}
-                  href="https://github.com/freed-project/freed"
+                  href="https://github.com/terran-labs/freed"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-[1.238rem] font-medium text-text-secondary"

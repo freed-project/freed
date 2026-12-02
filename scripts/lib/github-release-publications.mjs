@@ -72,7 +72,7 @@ function requestFailure(result) {
 }
 
 export function readGithubCommitAncestry({
-  repository = "freed-project/freed",
+  repository = "terran-labs/freed",
   fromRef,
   toRef,
   environment = process.env,
@@ -151,7 +151,7 @@ export function readGithubCommitAncestry({
 }
 
 export function readGithubReleasePublications({
-  repository = "freed-project/freed",
+  repository = "terran-labs/freed",
   environment = process.env,
   execFile = execFileSync,
   spawn = spawnSync,

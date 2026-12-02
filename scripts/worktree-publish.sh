@@ -476,7 +476,7 @@ verify_provider_ready_authority() {
 
 TITLE=""
 BASE_BRANCH="dev"
-PUBLISH_REPO="freed-project/freed"
+PUBLISH_REPO="terran-labs/freed"
 BODY_FILE=""
 INCLUDE_UNTRACKED=false
 READY_FOR_REVIEW=false

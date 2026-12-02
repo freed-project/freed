@@ -170,7 +170,7 @@ const ITEM_COUNT_XLARGE = 5_000;
 const SCROLL_LONG_TASK_COUNT_BUDGET = 2;
 const SCROLL_LONG_TASK_WORST_MS_BUDGET = 120;
 // Shared-runner frame timing is report-only per Tier 4 in docs/TESTING-STANDARD.md.
-// Owner decision: https://github.com/freed-project/freed/issues/2252.
+// Owner decision: https://github.com/terran-labs/freed/issues/2252.
 const SCROLL_FRAME_P95_MS_BUDGET = 50;
 const SCROLL_DROPPED_FRAME_BUDGET = 10;
 

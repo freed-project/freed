@@ -2246,7 +2246,7 @@ function canonicalFactoryClaim(value) {
   const issue = value?.githubIssue;
   const issueUrl =
     Number.isSafeInteger(issue?.number) && issue.number > 0
-      ? `https://github.com/freed-project/freed/issues/${issue.number}`
+      ? `https://github.com/terran-labs/freed/issues/${issue.number}`
       : null;
   const domains = value?.conflictDomains;
   const normalizedDomains = Array.isArray(domains)
@@ -13468,7 +13468,7 @@ function normalizePublisherScope(
       : "feature-pr";
   if (
     normalized.schemaVersion !== PUBLISH_SCOPE_SCHEMA_VERSION ||
-    normalized.repo !== "freed-project/freed" ||
+    normalized.repo !== "terran-labs/freed" ||
     !path.isAbsolute(normalized.worktree) ||
     path.normalize(normalized.worktree) !== normalized.worktree ||
     physicalWorktree !== normalized.worktree ||

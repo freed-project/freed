@@ -59,7 +59,7 @@ envelope above.
 ## Nightly recovery verification, 2026-09-07
 
 Nightly run
-[34137856661](https://github.com/freed-project/freed/actions/runs/34137856661)
+[34137856661](https://github.com/terran-labs/freed/actions/runs/34137856661)
 revalidated the configured browser matrix at exact dev commit
 `35037c157caf6ff991619ca91d201b8fa8af31bb`. Both final progress receipts report
 operation stage `complete`.

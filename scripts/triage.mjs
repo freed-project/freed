@@ -698,7 +698,7 @@ export function buildCandidates({
     const githubIssueNumber =
       candidate.bucket.debtIssueNumber ?? incidentIssues.at(-1)?.number ?? null;
     const githubIssueUrl = candidate.bucket.debtIssueNumber
-      ? `https://github.com/freed-project/freed/issues/${String(candidate.bucket.debtIssueNumber)}`
+      ? `https://github.com/terran-labs/freed/issues/${String(candidate.bucket.debtIssueNumber)}`
       : (incidentIssues.at(-1)?.url ?? null);
     return {
       ...candidate,

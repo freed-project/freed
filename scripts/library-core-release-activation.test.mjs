@@ -28,7 +28,7 @@ import { releaseInspectionRange } from "./release-receipt.mjs";
 const PRODUCT_SHA = "a".repeat(40);
 const PULL_NUMBER = 1_205;
 const COMMENT_ID = 9_001;
-const COMMENT_URL = `https://github.com/freed-project/freed/pull/${PULL_NUMBER}#issuecomment-${COMMENT_ID}`;
+const COMMENT_URL = `https://github.com/terran-labs/freed/pull/${PULL_NUMBER}#issuecomment-${COMMENT_ID}`;
 
 function reviewRequiredArtifact() {
   const transition = {
@@ -247,17 +247,17 @@ test("supported approval flow generates the exact comment and records only verif
         base: {
           ref: "dev",
           sha: "a".repeat(40),
-          repo: { full_name: "freed-project/freed" },
+          repo: { full_name: "terran-labs/freed" },
         },
         head: {
           sha: "b".repeat(40),
-          repo: { full_name: "freed-project/freed" },
+          repo: { full_name: "terran-labs/freed" },
         },
       },
       comment: {
         id: COMMENT_ID,
         html_url: COMMENT_URL,
-        issue_url: `https://api.github.com/repos/freed-project/freed/issues/${PULL_NUMBER}`,
+        issue_url: `https://api.github.com/repos/terran-labs/freed/issues/${PULL_NUMBER}`,
         user: { login: "AubreyF", type: "User" },
         body: commentBody,
       },

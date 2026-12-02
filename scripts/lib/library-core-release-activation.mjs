@@ -10,10 +10,10 @@ const RELEASE_TAG_PATTERN = /^v\d+\.\d+\.\d+(?:-dev)?$/;
 const DIGEST_PATTERN = /^sha256:[0-9a-f]{64}$/;
 const ACTIVATION_ID_PATTERN = /^[a-z0-9][a-z0-9._-]{0,127}$/;
 const GITHUB_APPROVAL_REFERENCE_PATTERN =
-  /^https:\/\/github\.com\/freed-project\/freed\/pull\/([1-9][0-9]*)#issuecomment-([1-9][0-9]*)$/;
+  /^https:\/\/github\.com\/terran-labs\/freed\/pull\/([1-9][0-9]*)#issuecomment-([1-9][0-9]*)$/;
 const CURRENT_TASK_APPROVAL_REFERENCE_PATTERN =
   /^current-task:([a-z0-9][a-z0-9._-]{0,127})#sha256:([0-9a-f]{64})$/;
-const LIBRARY_CORE_APPROVAL_REPOSITORY = "freed-project/freed";
+const LIBRARY_CORE_APPROVAL_REPOSITORY = "terran-labs/freed";
 const LIBRARY_CORE_APPROVAL_REVIEWER = "AubreyF";
 export const LIBRARY_CORE_ACTIVATION_MANIFEST_PATH =
   "docs/library-core-activation-manifest.json";

@@ -67,7 +67,7 @@ remove it after OIDC works.
 
 ## Adding Secrets to GitHub
 
-1. Go to `github.com/freed-project/freed/settings/secrets/actions`
+1. Go to `github.com/terran-labs/freed/settings/secrets/actions`
 2. Click "New repository secret"
 3. Add each secret listed above
 
@@ -180,7 +180,7 @@ instead of replacing a working key. The helper then installs a root-owned
 pending binding at
 `/Library/Application Support/Freed/release-tag-publisher.json`, opens the App
 installation page, and waits for an active selected-repository installation
-whose only repository is `freed-project/freed`. The native host can attest and
+whose only repository is `terran-labs/freed`. The native host can attest and
 verify an installation while the binding is pending, but it cannot publish a
 tag. Only exact installation proof promotes the binding to `active`.
 
@@ -230,7 +230,7 @@ Verify the installed publisher and its live App installation at any time:
 
 ```bash
 node scripts/release-tag-publisher-install.mjs verify
-node scripts/validate-release-tag-authority.mjs --repo=freed-project/freed
+node scripts/validate-release-tag-authority.mjs --repo=terran-labs/freed
 ```
 
 `./scripts/release-publish.sh <version>` is the installed-broker release entry point.
@@ -238,7 +238,7 @@ It rejects a dirty or wrong branch, a commit that differs from the protected
 remote tip, an unapproved or mismatched release receipt, an existing tag, a
 missing live policy, a changed publisher digest, or a mismatched App
 installation. The native host requests one short-lived installation token
-scoped to `freed-project/freed`, rechecks the remote branch and committed
+scoped to `terran-labs/freed`, rechecks the remote branch and committed
 receipt, creates one annotated tag, verifies the result, and revokes the token.
 It exposes no arbitrary ref, update, or deletion operation.
 

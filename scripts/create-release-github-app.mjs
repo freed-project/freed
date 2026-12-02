@@ -31,8 +31,8 @@ import { fileURLToPath } from "node:url";
 
 import { verifyReleaseTagPublisherInstallationReadiness } from "./lib/release-tag-publisher.mjs";
 
-export const RELEASE_GITHUB_APP_ORGANIZATION = "freed-project";
-export const RELEASE_GITHUB_APP_REPO = "freed-project/freed";
+export const RELEASE_GITHUB_APP_ORGANIZATION = "terran-labs";
+export const RELEASE_GITHUB_APP_REPO = "terran-labs/freed";
 export const RELEASE_GITHUB_APP_NAME = "Freed Release Publisher";
 export const RELEASE_GITHUB_APP_SLUG = "freed-release-publisher";
 export const RELEASE_TAG_PUBLISHER_PATH =
@@ -257,7 +257,7 @@ export function buildReleaseGitHubAppManifest({ origin }) {
     name: RELEASE_GITHUB_APP_NAME,
     url: "https://freed.wtf",
     description:
-      "Creates one reviewed immutable release tag for freed-project/freed.",
+      "Creates one reviewed immutable release tag for terran-labs/freed.",
     redirect_url: callbackUrl,
     public: false,
     default_permissions: { contents: "write" },
@@ -648,7 +648,7 @@ export async function pollReleaseAppInstallation(
     }
   }
   throw new Error(
-    "Timed out waiting for the release GitHub App installation on freed-project/freed.",
+    "Timed out waiting for the release GitHub App installation on terran-labs/freed.",
   );
 }
 

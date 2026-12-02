@@ -181,7 +181,7 @@ function prepareLiveMergedOutcomeBackfillFixture(stateRoot) {
       behavioral: true,
       metricId: "renderer-recovery-count",
       feature: "Authenticated Substack and Medium capture",
-      featurePullRequest: "https://github.com/freed-project/freed/pull/642",
+      featurePullRequest: "https://github.com/terran-labs/freed/pull/642",
       liveProviderTrafficAuthorized: false,
       soakMode: "offline-installed-build",
     },

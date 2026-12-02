@@ -51,7 +51,7 @@ if [[ "$LOCAL_RELEASE_SHA" != "$REMOTE_RELEASE_SHA" ]]; then
 fi
 
 "${NODE_BIN}" scripts/validate-release-identity.mjs --tag="${TAG}" --head-ref=HEAD
-"${NODE_BIN}" scripts/validate-release-tag-authority.mjs --repo=freed-project/freed
+"${NODE_BIN}" scripts/validate-release-tag-authority.mjs --repo=terran-labs/freed
 
 APPROVED=$("${NODE_BIN}" -e "
   const fs = require('fs');
@@ -93,7 +93,7 @@ fi
 
 if [[ "$CHANNEL" == "dev" ]]; then
   "${NODE_BIN}" scripts/validate-dev-integration-receipt.mjs \
-    --repo=freed-project/freed \
+    --repo=terran-labs/freed \
     --sha="${LOCAL_RELEASE_SHA}" \
     --branch=dev \
     --workflow=ci.yml
@@ -134,7 +134,7 @@ RELEASE_FILE_SHA256=$("${NODE_BIN}" -e "
 
 if [[ "${TAG_ALREADY_PUBLISHED}" != true ]]; then
   "${NODE_BIN}" scripts/release-tag-publisher.mjs publish \
-    --repo freed-project/freed \
+    --repo terran-labs/freed \
     --worktree "$(pwd -P)" \
     --tag "${TAG}" \
     --channel "${CHANNEL}" \

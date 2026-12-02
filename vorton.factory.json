@@ -1,7 +1,7 @@
 {
   "$schema": "./vorton.factory.schema.json",
   "schemaVersion": 1,
-  "repository": "freed-project/freed",
+  "repository": "terran-labs/freed",
   "baseBranch": "dev",
   "issues": {
     "requiredLabels": ["factory:ready"],

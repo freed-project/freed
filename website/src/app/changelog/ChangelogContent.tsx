@@ -378,7 +378,7 @@ function ReleaseCard({
                   {release.prNumbers.map((num) => (
                     <a
                       key={num}
-                      href={`https://github.com/freed-project/freed/pull/${num}`}
+                      href={`https://github.com/terran-labs/freed/pull/${num}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="pointer-events-auto text-xs text-text-muted transition-colors hover:text-text-primary"
@@ -547,7 +547,7 @@ export default function ChangelogContent({
             className="mt-12 text-center"
           >
             <a
-              href="https://github.com/freed-project/freed/releases"
+              href="https://github.com/terran-labs/freed/releases"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-text-muted transition-colors hover:text-text-primary"

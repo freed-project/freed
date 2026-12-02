@@ -257,7 +257,7 @@ of tasks. Each task has its own revision, stable task ID, state, timestamps,
 execution authority, provider authority, and JSON details. A task selected from
 the debt backlog stores its issue as
 `details.githubIssue: { number, url }`. The URL must exactly match
-`https://github.com/freed-project/freed/issues/<number>`. The nightly runner
+`https://github.com/terran-labs/freed/issues/<number>`. The nightly runner
 rejects missing or mismatched references. Closing or labeling an issue does not
 grant execution authority. Task state does not replace issue evidence, scope,
 gates, completion criteria, or disposition. A selected task also records a
@@ -1047,7 +1047,7 @@ Keychain provisioner. The manifest helper then creates the private
 `Freed Release Publisher` organization App, saves its private key only at
 `~/.freed/credentials/github-apps/freed-release-publisher.private-key.pem` as a
 mode `0600` current-user file, activates the digest-pinned binding, and requires
-a selected-repository installation for only `freed-project/freed`. Activation
+a selected-repository installation for only `terran-labs/freed`. Activation
 first installs a fail-closed pending binding. The native host may attest and
 verify installation while pending, but it cannot publish. Exact installation
 proof promotes the binding to active. The key is
@@ -1117,7 +1117,7 @@ permissions, the exact clean control commit, each downstream publisher file and
 digest, the pinned Node and GitHub CLI binaries, the private state directory,
 and the matching public-key record. It then derives the only permitted target
 from the caller's physical worktree. The scope binds
-`freed-project/freed`, worktree, branch, base lane, and the current canonical
+`terran-labs/freed`, worktree, branch, base lane, and the current canonical
 base commit. Scope schema v2 also binds one explicit publish mode. Normal dev
 and www work uses `feature-pr`. A `chore/promote-dev-to-main-*` branch uses
 `production-promotion`. A `chore/release-*` branch targeting `main` uses
@@ -1195,7 +1195,7 @@ validation, and exact PR rechecks still apply.
 The publisher lease has a fixed 30 minute absolute lifetime. Heartbeats cannot
 extend it beyond that boundary. The candidate helper revalidates the live
 policy-bound lease before push and immediately before every GitHub write. Each
-publisher lease is scoped to `freed-project/freed`, one physical worktree, one
+publisher lease is scoped to `terran-labs/freed`, one physical worktree, one
 branch, one base lane, and the exact canonical base commit. The helper binds the
 lease once to the final head commit before push. A later head, branch, base, or
 worktree mismatch fails closed. GitHub commands name the repository explicitly,
@@ -1321,7 +1321,7 @@ private mode `0600` JSON file outside the repository:
         "metricId": "renderer-recovery-count",
         "githubIssue": {
           "number": 1070,
-          "url": "https://github.com/freed-project/freed/issues/1070"
+          "url": "https://github.com/terran-labs/freed/issues/1070"
         }
       }
     }

@@ -38,7 +38,7 @@ export {
 
 const __filename = fileURLToPath(import.meta.url);
 const REPO_ROOT = path.resolve(path.dirname(__filename), "..");
-const CANONICAL_REPOSITORY = "freed-project/freed";
+const CANONICAL_REPOSITORY = "terran-labs/freed";
 const MODEL_CATALOG_MAX_AGE_MS = 24 * 60 * 60 * 1_000;
 const MODEL_CATALOG_MAX_FUTURE_SKEW_MS = 5 * 60 * 1_000;
 const MAX_CODEX_GLOBAL_STATE_BYTES = 16 * 1_024 * 1_024;

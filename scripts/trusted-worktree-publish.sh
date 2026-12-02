@@ -202,7 +202,7 @@ CANDIDATE_ORIGIN="$(
   GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null \
     /usr/bin/git -C "${CANDIDATE_ROOT}" config --local --get remote.origin.url
 )"
-if [[ "${CANDIDATE_ORIGIN}" != "https://github.com/freed-project/freed.git" ]]; then
+if [[ "${CANDIDATE_ORIGIN}" != "https://github.com/terran-labs/freed.git" ]]; then
   echo "Error: candidate origin is not the canonical Freed repository." >&2
   exit 1
 fi
@@ -227,7 +227,7 @@ if [[ "${BASE_BRANCH}" == "main" ]]; then
 fi
 CANONICAL_BASE_SHA="$(
   "${TRUSTED_GH_BIN}" api \
-    "repos/freed-project/freed/git/ref/heads/${BASE_BRANCH}" \
+    "repos/terran-labs/freed/git/ref/heads/${BASE_BRANCH}" \
     --jq .object.sha
 )"
 if [[ ! "${CANONICAL_BASE_SHA}" =~ ^[0-9a-f]{40}$ ]]; then
@@ -236,7 +236,7 @@ if [[ ! "${CANONICAL_BASE_SHA}" =~ ^[0-9a-f]{40}$ ]]; then
 fi
 GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null \
   /usr/bin/git -C "${CANDIDATE_ROOT}" fetch \
-    https://github.com/freed-project/freed.git \
+    https://github.com/terran-labs/freed.git \
     "refs/heads/${BASE_BRANCH}:refs/remotes/origin/${BASE_BRANCH}" >/dev/null
 if [[ "$(/usr/bin/git -C "${CANDIDATE_ROOT}" rev-parse "origin/${BASE_BRANCH}")" != "${CANONICAL_BASE_SHA}" ]]; then
   echo "Error: candidate base does not match the canonical GitHub base commit." >&2
@@ -265,7 +265,7 @@ elif [[ -n "${SCOPE_HEAD_SHA}" ]]; then
   exit 1
 fi
 if [[
-  "${SCOPE_REPO}" != "freed-project/freed" ||
+  "${SCOPE_REPO}" != "terran-labs/freed" ||
   "${SCOPE_WORKTREE}" != "${CANDIDATE_ROOT}" ||
   "${SCOPE_BRANCH}" != "${CANDIDATE_BRANCH}" ||
   "${SCOPE_BASE}" != "${BASE_BRANCH}" ||
@@ -358,6 +358,6 @@ PUBLISH_ACQUIRE_TOKEN=""
   FREED_PUBLISH_GIT_BIN=/usr/bin/git \
   FREED_PUBLISH_GH_BIN="${TRUSTED_GH_BIN}" \
   FREED_PUBLISH_PYTHON_BIN=/usr/bin/python3 \
-  FREED_PUBLISH_EXPECTED_REPO=freed-project/freed \
+  FREED_PUBLISH_EXPECTED_REPO=terran-labs/freed \
   NODE_BIN="${NODE_BIN}" \
   /bin/bash "${SCRIPT_DIR}/worktree-publish.sh" "$@"
