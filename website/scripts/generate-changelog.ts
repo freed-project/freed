@@ -125,7 +125,7 @@ async function fetchGitHubReleases(): Promise<GitHubRelease[]> {
 
   for (let page = 1; ; page += 1) {
     const pageReleases = await fetchJson<GitHubRelease[]>(
-      `https://api.github.com/repos/freed-project/freed/releases?per_page=${GITHUB_RELEASE_PAGE_SIZE.toLocaleString(
+      `https://api.github.com/repos/terran-labs/freed/releases?per_page=${GITHUB_RELEASE_PAGE_SIZE.toLocaleString(
         "en-US",
         { useGrouping: false },
       )}&page=${page.toLocaleString("en-US", { useGrouping: false })}`,
@@ -153,7 +153,7 @@ export async function fetchComparePrNumbers(
   const commits: GitHubCompare["commits"] = [];
   for (let page = 1; ; page += 1) {
     const compare = await fetchJson<GitHubCompare>(
-      `https://api.github.com/repos/freed-project/freed/compare/${encodeURIComponent(baseTag)}...${encodeURIComponent(headTag)}?per_page=100&page=${page}`,
+      `https://api.github.com/repos/terran-labs/freed/compare/${encodeURIComponent(baseTag)}...${encodeURIComponent(headTag)}?per_page=100&page=${page}`,
     );
     commits.push(...compare.commits);
     if (compare.commits.length < 100) break;
@@ -169,7 +169,7 @@ export async function fetchComparePrNumbers(
       const pulls = await fetchJson<
         Array<{ number: number; merged_at: string | null }>
       >(
-        `https://api.github.com/repos/freed-project/freed/commits/${commit.sha}/pulls?per_page=100&page=${page}`,
+        `https://api.github.com/repos/terran-labs/freed/commits/${commit.sha}/pulls?per_page=100&page=${page}`,
       );
       numbers.push(
         ...pulls.filter((pull) => pull.merged_at).map((pull) => pull.number),
@@ -308,7 +308,7 @@ async function releaseFromLocalArtifact(
 export async function fetchPublishedArtifact(
   tag: string,
 ): Promise<LocalReleaseArtifact | null> {
-  const url = `https://raw.githubusercontent.com/freed-project/freed/${encodeURIComponent(tag)}/release-notes/releases/${encodeURIComponent(tag)}.json`;
+  const url = `https://raw.githubusercontent.com/terran-labs/freed/${encodeURIComponent(tag)}/release-notes/releases/${encodeURIComponent(tag)}.json`;
   const response = await fetch(url, { signal: AbortSignal.timeout(30_000) });
   if (response.status === 404) return null; // Early releases predate structured notes.
   if (!response.ok)

@@ -83,7 +83,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <a
-                    href="https://github.com/freed-project/freed"
+                    href="https://github.com/terran-labs/freed"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-text-secondary text-sm transition-colors hover:text-text-primary"

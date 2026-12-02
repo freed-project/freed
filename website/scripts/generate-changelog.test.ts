@@ -21,7 +21,7 @@ test("loads approved PR provenance from the published tag without a local artifa
   t.mock.method(globalThis, "fetch", async (url: string) => {
     assert.equal(
       url,
-      "https://raw.githubusercontent.com/freed-project/freed/v26.10.500-dev/release-notes/releases/v26.10.500-dev.json",
+      "https://raw.githubusercontent.com/terran-labs/freed/v26.10.500-dev/release-notes/releases/v26.10.500-dev.json",
     );
     return Response.json(artifact);
   });
@@ -57,7 +57,7 @@ test("checks every build in daily groups and rejects an unpublished expected rel
     tag_name,
     body: "### Fixes\n- Fix loading",
     published_at: "2026-10-05T00:00:00Z",
-    html_url: `https://github.com/freed-project/freed/releases/tag/${tag_name}`,
+    html_url: `https://github.com/terran-labs/freed/releases/tag/${tag_name}`,
     draft: false,
     prerelease: true,
   }));

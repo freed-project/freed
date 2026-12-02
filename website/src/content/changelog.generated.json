@@ -25,7 +25,7 @@
         "text": "Tooling test selection handles lockfile flags and nested dependencies correctly, and GitHub Actions dependencies are updated"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.11.2300-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.11.2300-dev",
     "prNumbers": [
       2205,
       2274,
@@ -41,7 +41,7 @@
     "buildLinks": [
       {
         "version": "26.11.2300-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.11.2300-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.11.2300-dev",
         "channel": "dev"
       }
     ]
@@ -79,7 +79,7 @@
         "text": "Automated debt selection only picks up issues from trusted authors"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.11.1700-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.11.1700-dev",
     "prNumbers": [
       2204,
       2208,
@@ -109,7 +109,7 @@
     "buildLinks": [
       {
         "version": "26.11.1700-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.11.1700-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.11.1700-dev",
         "channel": "dev"
       }
     ]
@@ -123,14 +123,14 @@
     "features": [],
     "fixes": [
       {
-        "text": "Annotation transfer-hold tests wait within the existing bounded setup convention while preserving all three hold assertions. [#2201](https://github.com/freed-project/freed/pull/2201)"
+        "text": "Annotation transfer-hold tests wait within the existing bounded setup convention while preserving all three hold assertions. [#2201](https://github.com/terran-labs/freed/pull/2201)"
       },
       {
-        "text": "Release notes link pull requests using verified merged-commit associations. Empty or mismatched associations stay unlinked; unavailable, malformed or ambiguous lookups stop generation. [#2202](https://github.com/freed-project/freed/pull/2202)"
+        "text": "Release notes link pull requests using verified merged-commit associations. Empty or mismatched associations stay unlinked; unavailable, malformed or ambiguous lookups stop generation. [#2202](https://github.com/terran-labs/freed/pull/2202)"
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.900-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.900-dev",
     "prNumbers": [
       2201,
       2202
@@ -141,7 +141,7 @@
     "buildLinks": [
       {
         "version": "26.10.900-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.900-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.900-dev",
         "channel": "dev"
       }
     ]
@@ -155,10 +155,10 @@
     "features": [],
     "fixes": [
       {
-        "text": "The reader can use a newly hydrated first image without HTML while preserving the selected post's author and body and rejecting obsolete replies. [#2196](https://github.com/freed-project/freed/pull/2196)"
+        "text": "The reader can use a newly hydrated first image without HTML while preserving the selected post's author and body and rejecting obsolete replies. [#2196](https://github.com/terran-labs/freed/pull/2196)"
       },
       {
-        "text": "Replacing or canceling a search forwards cancellation to Freed Desktop and keeps obsolete results from updating the view. [#2191](https://github.com/freed-project/freed/pull/2191)"
+        "text": "Replacing or canceling a search forwards cancellation to Freed Desktop and keeps obsolete results from updating the view. [#2191](https://github.com/terran-labs/freed/pull/2191)"
       }
     ],
     "followUps": [
@@ -172,7 +172,7 @@
         "text": "Future producers that return distinct media require a new provider review. Live provider verification remains pending."
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.801-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.801-dev",
     "prNumbers": [
       2185,
       2191,
@@ -188,12 +188,12 @@
     "buildLinks": [
       {
         "version": "26.10.800-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.800-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.800-dev",
         "channel": "dev"
       },
       {
         "version": "26.10.801-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.801-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.801-dev",
         "channel": "dev"
       }
     ]
@@ -252,7 +252,7 @@
         "text": "Verify the new acceptance identity on both Macs before enrolling a disposable Library. Packaging isolation does not establish installed transfer acceptance."
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.702-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.702-dev",
     "prNumbers": [
       2156,
       2158,
@@ -272,17 +272,17 @@
     "buildLinks": [
       {
         "version": "26.10.700-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.700-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.700-dev",
         "channel": "dev"
       },
       {
         "version": "26.10.701-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.701-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.701-dev",
         "channel": "dev"
       },
       {
         "version": "26.10.702-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.702-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.702-dev",
         "channel": "dev"
       }
     ]
@@ -332,7 +332,7 @@
         "text": "Installed native UI acceptance and Windows authenticated-range annotation hydration remain separate verification work"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.601-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.601-dev",
     "prNumbers": [
       2152
     ],
@@ -342,7 +342,7 @@
     "buildLinks": [
       {
         "version": "26.10.601-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.601-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.601-dev",
         "channel": "dev"
       }
     ]
@@ -376,7 +376,7 @@
         "text": "Signed installed UI acceptance and passive deadline-path observation remain separate verification steps."
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.500-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.500-dev",
     "prNumbers": [
       2135
     ],
@@ -386,7 +386,7 @@
     "buildLinks": [
       {
         "version": "26.10.500-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.500-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.500-dev",
         "channel": "dev"
       }
     ]
@@ -474,7 +474,7 @@
         "text": "Writer admission delays remain a separate investigation"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.403-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.403-dev",
     "prNumbers": [
       2098,
       2099,
@@ -497,22 +497,22 @@
     "buildLinks": [
       {
         "version": "26.10.400-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.400-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.400-dev",
         "channel": "dev"
       },
       {
         "version": "26.10.401-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.401-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.401-dev",
         "channel": "dev"
       },
       {
         "version": "26.10.402-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.402-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.402-dev",
         "channel": "dev"
       },
       {
         "version": "26.10.403-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.403-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.403-dev",
         "channel": "dev"
       }
     ]
@@ -619,7 +619,7 @@
         "text": "Priority and social pass diagnostics remain default-off; sampled native startup stages are included without a CPU or latency improvement claim"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.305-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.305-dev",
     "prNumbers": [
       2059,
       2077,
@@ -652,27 +652,27 @@
     "buildLinks": [
       {
         "version": "26.10.300-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.300-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.300-dev",
         "channel": "dev"
       },
       {
         "version": "26.10.302-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.302-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.302-dev",
         "channel": "dev"
       },
       {
         "version": "26.10.303-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.303-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.303-dev",
         "channel": "dev"
       },
       {
         "version": "26.10.304-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.304-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.304-dev",
         "channel": "dev"
       },
       {
         "version": "26.10.305-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.305-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.305-dev",
         "channel": "dev"
       }
     ]
@@ -728,7 +728,7 @@
         "text": "Library transfer and schema-v2 lifecycle activation require a separate owner decision before they can be enabled."
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.200-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.200-dev",
     "prNumbers": [
       2060,
       2061,
@@ -746,7 +746,7 @@
     "buildLinks": [
       {
         "version": "26.10.200-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.10.200-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.10.200-dev",
         "channel": "dev"
       }
     ]
@@ -798,7 +798,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.1700-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.1700-dev",
     "prNumbers": [
       1824,
       1835,
@@ -846,7 +846,7 @@
     "buildLinks": [
       {
         "version": "26.9.1700-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.1700-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.1700-dev",
         "channel": "dev"
       }
     ]
@@ -873,7 +873,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.1400",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.1400",
     "prNumbers": [
       1999,
       2001,
@@ -889,7 +889,7 @@
     "buildLinks": [
       {
         "version": "26.9.1400",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.1400",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.1400",
         "channel": "production"
       }
     ]
@@ -910,7 +910,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.1001",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.1001",
     "prNumbers": [
       1992,
       1994
@@ -921,7 +921,7 @@
     "buildLinks": [
       {
         "version": "26.9.1001",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.1001",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.1001",
         "channel": "production"
       }
     ]
@@ -985,7 +985,7 @@
         "text": "Show pending enrollment accurately and record the stage of stalled Google Drive synchronization"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.903",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.903",
     "prNumbers": [
       1941,
       1947,
@@ -1005,22 +1005,22 @@
     "buildLinks": [
       {
         "version": "26.9.900",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.900",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.900",
         "channel": "production"
       },
       {
         "version": "26.9.901",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.901",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.901",
         "channel": "production"
       },
       {
         "version": "26.9.902",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.902",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.902",
         "channel": "production"
       },
       {
         "version": "26.9.903",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.903",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.903",
         "channel": "production"
       }
     ]
@@ -1075,7 +1075,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.803",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.803",
     "prNumbers": [
       1893,
       1897
@@ -1086,7 +1086,7 @@
     "buildLinks": [
       {
         "version": "26.9.803",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.803",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.803",
         "channel": "production"
       }
     ]
@@ -1156,7 +1156,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.602",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.602",
     "prNumbers": [
       1187,
       1189,
@@ -1324,12 +1324,12 @@
     "buildLinks": [
       {
         "version": "26.9.600",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.600",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.600",
         "channel": "production"
       },
       {
         "version": "26.9.602",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.602",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.602",
         "channel": "production"
       }
     ]
@@ -1363,7 +1363,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.601-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.601-dev",
     "prNumbers": [
       1802,
       1822,
@@ -1377,7 +1377,7 @@
     "buildLinks": [
       {
         "version": "26.9.601-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.601-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.601-dev",
         "channel": "dev"
       }
     ]
@@ -1442,7 +1442,7 @@
         "text": "Update PWA clients before importing checkpoints above the former receipt-count limit, then verify bidirectional sync"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.501-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.501-dev",
     "prNumbers": [
       1765,
       1789,
@@ -1456,12 +1456,12 @@
     "buildLinks": [
       {
         "version": "26.9.500-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.500-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.500-dev",
         "channel": "dev"
       },
       {
         "version": "26.9.501-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.501-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.501-dev",
         "channel": "dev"
       }
     ]
@@ -1486,7 +1486,7 @@
         "text": "Verify the signed build against the connected LinkedIn account on the installation machine"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.300-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.300-dev",
     "prNumbers": [
       1783,
       1787
@@ -1497,7 +1497,7 @@
     "buildLinks": [
       {
         "version": "26.9.300-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.300-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.300-dev",
         "channel": "dev"
       }
     ]
@@ -1532,7 +1532,7 @@
         "text": "Verify the signed build against the connected LinkedIn and Instagram accounts on the installation machine"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.200-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.200-dev",
     "prNumbers": [
       1634,
       1767,
@@ -1548,7 +1548,7 @@
     "buildLinks": [
       {
         "version": "26.9.200-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.200-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.200-dev",
         "channel": "dev"
       }
     ]
@@ -1574,7 +1574,7 @@
         "text": "Run installed verification and the bounded stability soak against the isolated dev build"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.100-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.100-dev",
     "prNumbers": [
       1762,
       1766
@@ -1585,7 +1585,7 @@
     "buildLinks": [
       {
         "version": "26.9.100-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.9.100-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.9.100-dev",
         "channel": "dev"
       }
     ]
@@ -1686,7 +1686,7 @@
         "text": "Soak the verified build before production promotion"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.3104-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.3104-dev",
     "prNumbers": [
       1673,
       1677,
@@ -1746,27 +1746,27 @@
     "buildLinks": [
       {
         "version": "26.8.3100-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.3100-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.3100-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.3101-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.3101-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.3101-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.3102-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.3102-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.3102-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.3103-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.3103-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.3103-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.3104-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.3104-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.3104-dev",
         "channel": "dev"
       }
     ]
@@ -1852,7 +1852,7 @@
         "text": "Publish immutable Google Drive checkpoints from bounded SQLite pages without loading the full Library into memory"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.3006-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.3006-dev",
     "prNumbers": [
       1652,
       1653,
@@ -1885,37 +1885,37 @@
     "buildLinks": [
       {
         "version": "26.8.3000-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.3000-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.3000-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.3001-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.3001-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.3001-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.3002-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.3002-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.3002-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.3003-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.3003-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.3003-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.3004-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.3004-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.3004-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.3005-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.3005-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.3005-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.3006-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.3006-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.3006-dev",
         "channel": "dev"
       }
     ]
@@ -2022,7 +2022,7 @@
         "text": "The SQLite release now upgrades real-world Libraries without reopening the retired engines"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.2906-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.2906-dev",
     "prNumbers": [
       1187,
       1189,
@@ -2061,22 +2061,22 @@
     "buildLinks": [
       {
         "version": "26.8.2901-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.2901-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.2901-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.2902-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.2902-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.2902-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.2903-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.2903-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.2903-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.2906-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.2906-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.2906-dev",
         "channel": "dev"
       }
     ]
@@ -2156,7 +2156,7 @@
         "text": "Retire remaining compatibility shell reads"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.2002-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.2002-dev",
     "prNumbers": [
       1542,
       1543,
@@ -2207,12 +2207,12 @@
     "buildLinks": [
       {
         "version": "26.8.2001-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.2001-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.2001-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.2002-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.2002-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.2002-dev",
         "channel": "dev"
       }
     ]
@@ -2274,7 +2274,7 @@
         "text": "Provider-neutral headless Primary supervision and capability-bounded scraper actors are still being built; this release adds no new social provider traffic"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1901",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1901",
     "prNumbers": [
       1564,
       1575,
@@ -2288,12 +2288,12 @@
     "buildLinks": [
       {
         "version": "26.8.1900",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1900",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1900",
         "channel": "production"
       },
       {
         "version": "26.8.1901",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1901",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1901",
         "channel": "production"
       }
     ]
@@ -2321,7 +2321,7 @@
         "text": "Freed moves immutable Library objects through Google Drive and never uploads SQLite, WAL, or SHM files"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1800",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1800",
     "prNumbers": [
       1556
     ],
@@ -2331,7 +2331,7 @@
     "buildLinks": [
       {
         "version": "26.8.1800",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1800",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1800",
         "channel": "production"
       }
     ]
@@ -2375,7 +2375,7 @@
         "text": "Google Drive sync remains intentionally local-first: SQLite files stay on each device while immutable Library objects move through the user's Drive"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1501",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1501",
     "prNumbers": [
       1544,
       1545,
@@ -2388,12 +2388,12 @@
     "buildLinks": [
       {
         "version": "26.8.1500",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1500",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1500",
         "channel": "production"
       },
       {
         "version": "26.8.1501",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1501",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1501",
         "channel": "production"
       }
     ]
@@ -2452,7 +2452,7 @@
         "text": "Compare the installed build against matched historical runtime windows"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1407",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1407",
     "prNumbers": [
       990,
       991,
@@ -2797,32 +2797,32 @@
     "buildLinks": [
       {
         "version": "26.8.1400",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1400",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1400",
         "channel": "production"
       },
       {
         "version": "26.8.1401",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1401",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1401",
         "channel": "production"
       },
       {
         "version": "26.8.1403",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1403",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1403",
         "channel": "production"
       },
       {
         "version": "26.8.1404",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1404",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1404",
         "channel": "production"
       },
       {
         "version": "26.8.1405",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1405",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1405",
         "channel": "production"
       },
       {
         "version": "26.8.1407",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1407",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1407",
         "channel": "production"
       }
     ]
@@ -2872,7 +2872,7 @@
         "text": "Compare the installed build against matched historical runtime windows"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1406-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1406-dev",
     "prNumbers": [
       1463,
       1464,
@@ -2920,7 +2920,7 @@
     "buildLinks": [
       {
         "version": "26.8.1406-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1406-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1406-dev",
         "channel": "dev"
       }
     ]
@@ -2976,7 +2976,7 @@
         "text": "Measure SQLite and IndexedDB memory on older low-memory devices"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1303-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1303-dev",
     "prNumbers": [
       1408,
       1423,
@@ -3016,22 +3016,22 @@
     "buildLinks": [
       {
         "version": "26.8.1300-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1300-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1300-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.1301-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1301-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1301-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.1302-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1302-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1302-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.1303-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1303-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1303-dev",
         "channel": "dev"
       }
     ]
@@ -3077,7 +3077,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1203-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1203-dev",
     "prNumbers": [
       1409,
       1410,
@@ -3097,7 +3097,7 @@
     "buildLinks": [
       {
         "version": "26.8.1203-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1203-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1203-dev",
         "channel": "dev"
       }
     ]
@@ -3150,7 +3150,7 @@
         "text": "SQLite keeps the full Library out of browser memory"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1103-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1103-dev",
     "prNumbers": [
       1395,
       1396,
@@ -3171,22 +3171,22 @@
     "buildLinks": [
       {
         "version": "26.8.1100-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1100-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1100-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.1101-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1101-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1101-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.1102-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1102-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1102-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.1103-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1103-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1103-dev",
         "channel": "dev"
       }
     ]
@@ -3263,7 +3263,7 @@
         "text": "Give the PWA a complete IndexedDB Library reader and search path, signed read-state intents, and exact single-writer ownership transfer"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1004-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1004-dev",
     "prNumbers": [
       1297,
       1298,
@@ -3352,22 +3352,22 @@
     "buildLinks": [
       {
         "version": "26.8.1001-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1001-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1001-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.1002-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1002-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1002-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.1003-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1003-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1003-dev",
         "channel": "dev"
       },
       {
         "version": "26.8.1004-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.8.1004-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.8.1004-dev",
         "channel": "dev"
       }
     ]
@@ -3423,7 +3423,7 @@
         "text": "Coordinate immutable Library Core publication"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.3100-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.3100-dev",
     "prNumbers": [
       1275,
       1276,
@@ -3451,7 +3451,7 @@
     "buildLinks": [
       {
         "version": "26.7.3100-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.3100-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.3100-dev",
         "channel": "dev"
       }
     ]
@@ -3504,7 +3504,7 @@
         "text": "This activation changes only local storage reads. It adds no provider requests, navigation, cookies, headers, retries, or cadence"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.3001-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.3001-dev",
     "prNumbers": [
       1237,
       1242,
@@ -3544,12 +3544,12 @@
     "buildLinks": [
       {
         "version": "26.7.3000-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.3000-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.3000-dev",
         "channel": "dev"
       },
       {
         "version": "26.7.3001-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.3001-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.3001-dev",
         "channel": "dev"
       }
     ]
@@ -3599,7 +3599,7 @@
         "text": "The new themes do not change provider requests, navigation, cookies, headers, retries, or cadence"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.2901-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.2901-dev",
     "prNumbers": [
       1212,
       1216,
@@ -3627,7 +3627,7 @@
     "buildLinks": [
       {
         "version": "26.7.2901-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.2901-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.2901-dev",
         "channel": "dev"
       }
     ]
@@ -3674,7 +3674,7 @@
         "text": "The Library Core activation manifest declares no storage transition for this release"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.2800-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.2800-dev",
     "prNumbers": [
       1197,
       1198,
@@ -3691,7 +3691,7 @@
     "buildLinks": [
       {
         "version": "26.7.2800-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.2800-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.2800-dev",
         "channel": "dev"
       }
     ]
@@ -3741,7 +3741,7 @@
         "text": "Facebook and Instagram may still pause at the WebKit memory gate. The corpus remains resident in Automerge until the storage migration removes it from the renderer"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.2703-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.2703-dev",
     "prNumbers": [
       990,
       991,
@@ -3829,12 +3829,12 @@
     "buildLinks": [
       {
         "version": "26.7.2701-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.2701-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.2701-dev",
         "channel": "dev"
       },
       {
         "version": "26.7.2703-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.2703-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.2703-dev",
         "channel": "dev"
       }
     ]
@@ -3899,7 +3899,7 @@
         "text": "Freed does not download or cache YouTube video or audio. Offline downloads remain in YouTube Premium through the private playlist."
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.2300",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.2300",
     "prNumbers": [
       642,
       917,
@@ -3964,7 +3964,7 @@
     "buildLinks": [
       {
         "version": "26.7.2300",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.2300",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.2300",
         "channel": "production"
       }
     ]
@@ -4004,7 +4004,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.1501-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.1501-dev",
     "prNumbers": [
       642,
       949,
@@ -4048,7 +4048,7 @@
     "buildLinks": [
       {
         "version": "26.7.1501-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.1501-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.1501-dev",
         "channel": "dev"
       }
     ]
@@ -4069,7 +4069,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.1200-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.1200-dev",
     "prNumbers": [
       950,
       954
@@ -4080,7 +4080,7 @@
     "buildLinks": [
       {
         "version": "26.7.1200-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.1200-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.1200-dev",
         "channel": "dev"
       }
     ]
@@ -4115,7 +4115,7 @@
         "text": "Large offline audio and video packages remain future work; this build hands offline downloads to YouTube Premium through the private playlist"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.1000-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.1000-dev",
     "prNumbers": [
       940,
       942,
@@ -4129,7 +4129,7 @@
     "buildLinks": [
       {
         "version": "26.7.1000-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.1000-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.1000-dev",
         "channel": "dev"
       }
     ]
@@ -4157,7 +4157,7 @@
         "text": "P1-01 is the first cloud-loop damper; the PWA-side and GDrive self-write dampers follow, one per soak cycle"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.900-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.900-dev",
     "prNumbers": [
       934,
       935,
@@ -4171,7 +4171,7 @@
     "buildLinks": [
       {
         "version": "26.7.900-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.900-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.900-dev",
         "channel": "dev"
       }
     ]
@@ -4195,7 +4195,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.800-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.800-dev",
     "prNumbers": [
       927,
       929,
@@ -4207,7 +4207,7 @@
     "buildLinks": [
       {
         "version": "26.7.800-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.800-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.800-dev",
         "channel": "dev"
       }
     ]
@@ -4233,7 +4233,7 @@
         "text": "Alarms are observation-only this build; their circuit breakers land next, one per soak cycle, so each alarm first observes its pathology as a positive control"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.701-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.701-dev",
     "prNumbers": [
       917,
       920,
@@ -4246,7 +4246,7 @@
     "buildLinks": [
       {
         "version": "26.7.701-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.701-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.701-dev",
         "channel": "dev"
       }
     ]
@@ -4293,7 +4293,7 @@
         "text": "Freed Desktop provider sync soaks now avoid duplicate traffic and record when LinkedIn returns zero posts."
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.700",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.700",
     "prNumbers": [
       746,
       793,
@@ -4397,7 +4397,7 @@
     "buildLinks": [
       {
         "version": "26.7.700",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.700",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.700",
         "channel": "production"
       }
     ]
@@ -4453,7 +4453,7 @@
         "text": "worktree-publish --ready closeout flag so finished PRs leave draft"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.301-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.301-dev",
     "prNumbers": [
       894,
       897,
@@ -4476,7 +4476,7 @@
     "buildLinks": [
       {
         "version": "26.7.301-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.301-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.301-dev",
         "channel": "dev"
       }
     ]
@@ -4513,7 +4513,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.203-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.203-dev",
     "prNumbers": [
       746,
       887,
@@ -4532,12 +4532,12 @@
     "buildLinks": [
       {
         "version": "26.7.201-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.201-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.201-dev",
         "channel": "dev"
       },
       {
         "version": "26.7.203-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.7.203-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.7.203-dev",
         "channel": "dev"
       }
     ]
@@ -4561,7 +4561,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2901-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2901-dev",
     "prNumbers": [
       884,
       885,
@@ -4574,12 +4574,12 @@
     "buildLinks": [
       {
         "version": "26.6.2900-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2900-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2900-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.2901-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2901-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2901-dev",
         "channel": "dev"
       }
     ]
@@ -4627,7 +4627,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2804-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2804-dev",
     "prNumbers": [
       878,
       879,
@@ -4646,27 +4646,27 @@
     "buildLinks": [
       {
         "version": "26.6.2800-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2800-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2800-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.2801-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2801-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2801-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.2802-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2802-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2802-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.2803-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2803-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2803-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.2804-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2804-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2804-dev",
         "channel": "dev"
       }
     ]
@@ -4693,7 +4693,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2703-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2703-dev",
     "prNumbers": [
       874,
       875,
@@ -4709,22 +4709,22 @@
     "buildLinks": [
       {
         "version": "26.6.2700-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2700-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2700-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.2701-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2701-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2701-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.2702-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2702-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2702-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.2703-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2703-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2703-dev",
         "channel": "dev"
       }
     ]
@@ -4754,7 +4754,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2600-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2600-dev",
     "prNumbers": [
       858,
       861,
@@ -4777,7 +4777,7 @@
     "buildLinks": [
       {
         "version": "26.6.2600-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.2600-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.2600-dev",
         "channel": "dev"
       }
     ]
@@ -4835,7 +4835,7 @@
         "text": "Honest terminal sync results"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1810-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1810-dev",
     "prNumbers": [
       840,
       841,
@@ -4871,47 +4871,47 @@
     "buildLinks": [
       {
         "version": "26.6.1801-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1801-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1801-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.1802-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1802-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1802-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.1803-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1803-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1803-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.1804-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1804-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1804-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.1805-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1805-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1805-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.1806-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1806-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1806-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.1807-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1807-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1807-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.1808-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1808-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1808-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.1810-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1810-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1810-dev",
         "channel": "dev"
       }
     ]
@@ -4985,7 +4985,7 @@
         "text": "Merge latest dev after v26.6.1701-dev release prep"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1703-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1703-dev",
     "prNumbers": [
       793,
       795,
@@ -5019,22 +5019,22 @@
     "buildLinks": [
       {
         "version": "26.6.1700-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1700-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1700-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.1701-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1701-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1701-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.1702-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1702-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1702-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.1703-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.1703-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.1703-dev",
         "channel": "dev"
       }
     ]
@@ -5070,7 +5070,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.901",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.901",
     "prNumbers": [
       824,
       827
@@ -5081,7 +5081,7 @@
     "buildLinks": [
       {
         "version": "26.6.901",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.901",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.901",
         "channel": "production"
       }
     ]
@@ -5145,7 +5145,7 @@
         "text": "Phone Google Drive sync now imports populated cloud libraries without reload loops, and blocked sync states are easier to recover from"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.805",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.805",
     "prNumbers": [
       798,
       800,
@@ -5161,22 +5161,22 @@
     "buildLinks": [
       {
         "version": "26.6.800",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.800",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.800",
         "channel": "production"
       },
       {
         "version": "26.6.803",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.803",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.803",
         "channel": "production"
       },
       {
         "version": "26.6.804",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.804",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.804",
         "channel": "production"
       },
       {
         "version": "26.6.805",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.805",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.805",
         "channel": "production"
       }
     ]
@@ -5212,7 +5212,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.604",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.604",
     "prNumbers": [
       776,
       779,
@@ -5235,17 +5235,17 @@
     "buildLinks": [
       {
         "version": "26.6.601",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.601",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.601",
         "channel": "production"
       },
       {
         "version": "26.6.602",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.602",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.602",
         "channel": "production"
       },
       {
         "version": "26.6.604",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.604",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.604",
         "channel": "production"
       }
     ]
@@ -5259,7 +5259,7 @@
     "features": [],
     "fixes": [],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.603-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.603-dev",
     "prNumbers": [
       776,
       779,
@@ -5276,7 +5276,7 @@
     "buildLinks": [
       {
         "version": "26.6.603-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.603-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.603-dev",
         "channel": "dev"
       }
     ]
@@ -5304,7 +5304,7 @@
         "text": "Stabilize update hover regression"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.504",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.504",
     "prNumbers": [
       763,
       764,
@@ -5322,7 +5322,7 @@
     "buildLinks": [
       {
         "version": "26.6.504",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.504",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.504",
         "channel": "production"
       }
     ]
@@ -5356,7 +5356,7 @@
         "text": "Loosen changelog preview release assertion"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.502-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.502-dev",
     "prNumbers": [
       763,
       764,
@@ -5372,7 +5372,7 @@
     "buildLinks": [
       {
         "version": "26.6.502-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.502-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.502-dev",
         "channel": "dev"
       }
     ]
@@ -5446,7 +5446,7 @@
         "text": "Defer RSS content backfill under WebKit pressure"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.407",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.407",
     "prNumbers": [
       689,
       690,
@@ -5506,17 +5506,17 @@
     "buildLinks": [
       {
         "version": "26.6.404",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.404",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.404",
         "channel": "production"
       },
       {
         "version": "26.6.406",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.406",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.406",
         "channel": "production"
       },
       {
         "version": "26.6.407",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.407",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.407",
         "channel": "production"
       }
     ]
@@ -5584,7 +5584,7 @@
         "text": "Defer RSS content backfill under WebKit pressure"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.402-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.402-dev",
     "prNumbers": [
       689,
       690,
@@ -5637,7 +5637,7 @@
     "buildLinks": [
       {
         "version": "26.6.402-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.402-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.402-dev",
         "channel": "dev"
       }
     ]
@@ -5677,7 +5677,7 @@
         "text": "Public changelog and updater metadata will be refreshed after the production build publishes"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.303",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.303",
     "prNumbers": [
       730,
       733,
@@ -5692,17 +5692,17 @@
     "buildLinks": [
       {
         "version": "26.6.301",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.301",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.301",
         "channel": "production"
       },
       {
         "version": "26.6.302",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.302",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.302",
         "channel": "production"
       },
       {
         "version": "26.6.303",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.303",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.303",
         "channel": "production"
       }
     ]
@@ -5799,7 +5799,7 @@
         "text": "Phase 4, Phase 5, Phase 6, and the public roadmap now describe the manual sync and diagnostics behavior as shipped."
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.204",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.204",
     "prNumbers": [
       681,
       682,
@@ -5845,12 +5845,12 @@
     "buildLinks": [
       {
         "version": "26.6.203",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.203",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.203",
         "channel": "production"
       },
       {
         "version": "26.6.204",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.204",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.204",
         "channel": "production"
       }
     ]
@@ -5886,7 +5886,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.103-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.103-dev",
     "prNumbers": [
       681,
       682,
@@ -5905,22 +5905,22 @@
     "buildLinks": [
       {
         "version": "26.6.100-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.100-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.100-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.101-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.101-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.101-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.102-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.102-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.102-dev",
         "channel": "dev"
       },
       {
         "version": "26.6.103-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.6.103-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.6.103-dev",
         "channel": "dev"
       }
     ]
@@ -5981,7 +5981,7 @@
         "text": "Install this build and verify RSS failures stop piling up in sync health"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3117-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3117-dev",
     "prNumbers": [
       644,
       654,
@@ -6019,47 +6019,47 @@
     "buildLinks": [
       {
         "version": "26.5.3105-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3105-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3105-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3106-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3106-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3106-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3109-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3109-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3109-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3110-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3110-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3110-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3112-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3112-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3112-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3114-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3114-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3114-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3115-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3115-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3115-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3116-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3116-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3116-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3117-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3117-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3117-dev",
         "channel": "dev"
       }
     ]
@@ -6130,7 +6130,7 @@
         "text": "Keep monitoring installed memory pressure during long social sync so scrape budgets can be tuned from real data."
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3113",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3113",
     "prNumbers": [
       379,
       395,
@@ -6369,7 +6369,7 @@
     "buildLinks": [
       {
         "version": "26.5.3113",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3113",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3113",
         "channel": "production"
       }
     ]
@@ -6461,7 +6461,7 @@
         "text": "Shared content-signal backfill now scans feed items in one pass instead of building stale item arrays for every batch"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3011-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3011-dev",
     "prNumbers": [
       608,
       609,
@@ -6508,62 +6508,62 @@
     "buildLinks": [
       {
         "version": "26.5.3000-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3000-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3000-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3001-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3001-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3001-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3002-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3002-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3002-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3003-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3003-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3003-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3004-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3004-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3004-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3005-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3005-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3005-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3006-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3006-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3006-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3007-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3007-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3007-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3008-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3008-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3008-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3009-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3009-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3009-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3010-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3010-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3010-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.3011-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.3011-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.3011-dev",
         "channel": "dev"
       }
     ]
@@ -6631,7 +6631,7 @@
         "text": "Faster dense views with safer nightly tuning"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.2903-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.2903-dev",
     "prNumbers": [
       379,
       606,
@@ -6656,17 +6656,17 @@
     "buildLinks": [
       {
         "version": "26.5.2900-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.2900-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.2900-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.2901-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.2901-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.2901-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.2903-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.2903-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.2903-dev",
         "channel": "dev"
       }
     ]
@@ -6684,7 +6684,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.2700-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.2700-dev",
     "prNumbers": [
       605
     ],
@@ -6694,7 +6694,7 @@
     "buildLinks": [
       {
         "version": "26.5.2700-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.2700-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.2700-dev",
         "channel": "dev"
       }
     ]
@@ -6721,7 +6721,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.2603-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.2603-dev",
     "prNumbers": [
       601,
       602,
@@ -6736,17 +6736,17 @@
     "buildLinks": [
       {
         "version": "26.5.2600-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.2600-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.2600-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.2601-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.2601-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.2601-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.2603-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.2603-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.2603-dev",
         "channel": "dev"
       }
     ]
@@ -6874,7 +6874,7 @@
         "text": "Treat Settings scroll as the next measured performance surface because it remains the largest budget miss"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1201-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1201-dev",
     "prNumbers": [
       598,
       599
@@ -6885,7 +6885,7 @@
     "buildLinks": [
       {
         "version": "26.5.1201-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1201-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1201-dev",
         "channel": "dev"
       }
     ]
@@ -7001,7 +7001,7 @@
         "text": "Treat Settings scroll as the next measured performance surface because it remains the largest budget miss"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1112-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1112-dev",
     "prNumbers": [
       405,
       583,
@@ -7035,57 +7035,57 @@
     "buildLinks": [
       {
         "version": "26.5.1100-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1100-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1100-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.1101-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1101-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1101-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.1102-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1102-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1102-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.1104-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1104-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1104-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.1105-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1105-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1105-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.1106-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1106-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1106-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.1107-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1107-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1107-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.1108-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1108-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1108-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.1109-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1109-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1109-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.1110-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1110-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1110-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.1112-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1112-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1112-dev",
         "channel": "dev"
       }
     ]
@@ -7186,7 +7186,7 @@
         "text": "Settings scroll and Friends graph stability"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1015-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1015-dev",
     "prNumbers": [
       395,
       396,
@@ -7350,27 +7350,27 @@
     "buildLinks": [
       {
         "version": "26.5.1003-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1003-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1003-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.1004-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1004-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1004-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.1010-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1010-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1010-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.1013-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1013-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1013-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.1015-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.1015-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.1015-dev",
         "channel": "dev"
       }
     ]
@@ -7443,7 +7443,7 @@
         "text": "Reduces dense Map marker work, speeds Settings, and sheds feed media earlier under WebKit pressure"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.914-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.914-dev",
     "prNumbers": [
       543,
       544,
@@ -7480,52 +7480,52 @@
     "buildLinks": [
       {
         "version": "26.5.901-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.901-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.901-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.903-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.903-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.903-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.905-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.905-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.905-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.906-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.906-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.906-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.907-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.907-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.907-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.908-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.908-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.908-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.909-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.909-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.909-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.910-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.910-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.910-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.911-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.911-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.911-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.914-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.914-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.914-dev",
         "channel": "dev"
       }
     ]
@@ -7580,7 +7580,7 @@
         "text": "Continue the installed soak and watch WebKit process pressure separately from foreground frame timing"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.807-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.807-dev",
     "prNumbers": [
       531,
       532,
@@ -7606,32 +7606,32 @@
     "buildLinks": [
       {
         "version": "26.5.800-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.800-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.800-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.801-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.801-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.801-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.803-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.803-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.803-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.804-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.804-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.804-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.805-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.805-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.805-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.807-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.807-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.807-dev",
         "channel": "dev"
       }
     ]
@@ -7719,7 +7719,7 @@
         "text": "Watch for hidden heartbeat stale events in the installed build to confirm recovery is suppressed while visible foreground stalls still recover."
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.705-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.705-dev",
     "prNumbers": [
       510,
       511,
@@ -7749,22 +7749,22 @@
     "buildLinks": [
       {
         "version": "26.5.700-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.700-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.700-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.701-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.701-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.701-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.704-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.704-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.704-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.705-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.705-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.705-dev",
         "channel": "dev"
       }
     ]
@@ -7856,7 +7856,7 @@
         "text": "Content and documentation work"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.702",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.702",
     "prNumbers": [
       458,
       459,
@@ -7910,7 +7910,7 @@
     "buildLinks": [
       {
         "version": "26.5.702",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.702",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.702",
         "channel": "production"
       }
     ]
@@ -7998,7 +7998,7 @@
         "text": "Recycle blocked scraper windows"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.633-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.633-dev",
     "prNumbers": [
       458,
       459,
@@ -8063,92 +8063,92 @@
     "buildLinks": [
       {
         "version": "26.5.600-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.600-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.600-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.601-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.601-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.601-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.602-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.602-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.602-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.603-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.603-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.603-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.604-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.604-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.604-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.605-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.605-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.605-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.607-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.607-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.607-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.608-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.608-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.608-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.609-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.609-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.609-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.611-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.611-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.611-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.613-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.613-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.613-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.614-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.614-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.614-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.615-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.615-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.615-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.618-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.618-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.618-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.619-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.619-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.619-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.620-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.620-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.620-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.621-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.621-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.621-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.633-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.633-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.633-dev",
         "channel": "dev"
       }
     ]
@@ -8231,7 +8231,7 @@
         "text": "Use measured budget misses to choose the next surface instead of intuition"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.517-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.517-dev",
     "prNumbers": [
       434,
       435,
@@ -8278,82 +8278,82 @@
     "buildLinks": [
       {
         "version": "26.5.500-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.500-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.500-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.501-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.501-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.501-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.502-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.502-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.502-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.503-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.503-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.503-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.504-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.504-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.504-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.505-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.505-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.505-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.506-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.506-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.506-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.507-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.507-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.507-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.510-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.510-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.510-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.511-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.511-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.511-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.512-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.512-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.512-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.513-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.513-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.513-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.514-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.514-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.514-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.515-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.515-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.515-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.516-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.516-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.516-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.517-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.517-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.517-dev",
         "channel": "dev"
       }
     ]
@@ -8405,7 +8405,7 @@
         "text": "Reader, sidebar, and settings UX work"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.406-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.406-dev",
     "prNumbers": [
       408,
       418,
@@ -8428,22 +8428,22 @@
     "buildLinks": [
       {
         "version": "26.5.402-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.402-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.402-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.404-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.404-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.404-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.405-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.405-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.405-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.406-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.406-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.406-dev",
         "channel": "dev"
       }
     ]
@@ -8485,7 +8485,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.403",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.403",
     "prNumbers": [
       408,
       418,
@@ -8504,12 +8504,12 @@
     "buildLinks": [
       {
         "version": "26.5.400",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.400",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.400",
         "channel": "production"
       },
       {
         "version": "26.5.403",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.403",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.403",
         "channel": "production"
       }
     ]
@@ -8562,7 +8562,7 @@
         "text": "Reverse integration will merge this production release back into dev after updater verification."
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.309",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.309",
     "prNumbers": [
       320,
       321,
@@ -8646,7 +8646,7 @@
     "buildLinks": [
       {
         "version": "26.5.309",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.309",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.309",
         "channel": "production"
       }
     ]
@@ -8714,7 +8714,7 @@
         "text": "Added compact, comfortable, and expansive feed card density controls with matching skeleton heights and bounded internal scrolling for floating menus"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.308-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.308-dev",
     "prNumbers": [
       399,
       401,
@@ -8738,22 +8738,22 @@
     "buildLinks": [
       {
         "version": "26.5.300-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.300-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.300-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.301-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.301-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.301-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.302-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.302-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.302-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.308-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.308-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.308-dev",
         "channel": "dev"
       }
     ]
@@ -8784,7 +8784,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.201-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.201-dev",
     "prNumbers": [
       395,
       396,
@@ -8797,7 +8797,7 @@
     "buildLinks": [
       {
         "version": "26.5.201-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.201-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.201-dev",
         "channel": "dev"
       }
     ]
@@ -8861,7 +8861,7 @@
         "text": "Route desktop hot-path side effects"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.103-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.103-dev",
     "prNumbers": [
       385,
       386,
@@ -8880,17 +8880,17 @@
     "buildLinks": [
       {
         "version": "26.5.101-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.101-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.101-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.102-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.102-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.102-dev",
         "channel": "dev"
       },
       {
         "version": "26.5.103-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.5.103-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.5.103-dev",
         "channel": "dev"
       }
     ]
@@ -8976,7 +8976,7 @@
         "text": "Source action menus and provider status surfaces now have tighter geometry coverage in the desktop E2E suite"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.3006-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.3006-dev",
     "prNumbers": [
       355,
       361,
@@ -9013,32 +9013,32 @@
     "buildLinks": [
       {
         "version": "26.4.3000-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.3000-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.3000-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.3001-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.3001-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.3001-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.3002-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.3002-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.3002-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.3003-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.3003-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.3003-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.3005-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.3005-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.3005-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.3006-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.3006-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.3006-dev",
         "channel": "dev"
       }
     ]
@@ -9078,7 +9078,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2904-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2904-dev",
     "prNumbers": [
       354,
       356,
@@ -9097,27 +9097,27 @@
     "buildLinks": [
       {
         "version": "26.4.2900-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2900-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2900-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.2901-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2901-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2901-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.2902-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2902-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2902-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.2903-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2903-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2903-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.2904-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2904-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2904-dev",
         "channel": "dev"
       }
     ]
@@ -9131,7 +9131,7 @@
     "features": [],
     "fixes": [],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2800-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2800-dev",
     "prNumbers": [
       352,
       353
@@ -9142,7 +9142,7 @@
     "buildLinks": [
       {
         "version": "26.4.2800-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2800-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2800-dev",
         "channel": "dev"
       }
     ]
@@ -9167,7 +9167,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2700-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2700-dev",
     "prNumbers": [
       350,
       351
@@ -9178,7 +9178,7 @@
     "buildLinks": [
       {
         "version": "26.4.2700-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2700-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2700-dev",
         "channel": "dev"
       }
     ]
@@ -9240,7 +9240,7 @@
         "text": "Rebuild friends graph for scale"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2606-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2606-dev",
     "prNumbers": [
       320,
       321,
@@ -9267,17 +9267,17 @@
     "buildLinks": [
       {
         "version": "26.4.2604-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2604-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2604-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.2605-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2605-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2605-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.2606-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2606-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2606-dev",
         "channel": "dev"
       }
     ]
@@ -9291,7 +9291,7 @@
     "features": [],
     "fixes": [],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2500-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2500-dev",
     "prNumbers": [
       317,
       318,
@@ -9303,7 +9303,7 @@
     "buildLinks": [
       {
         "version": "26.4.2500-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2500-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2500-dev",
         "channel": "dev"
       }
     ]
@@ -9383,7 +9383,7 @@
         "text": "Tiered validation and reverse merge workflow"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2401-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2401-dev",
     "prNumbers": [
       206,
       207,
@@ -9428,7 +9428,7 @@
     "buildLinks": [
       {
         "version": "26.4.2401-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2401-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2401-dev",
         "channel": "dev"
       }
     ]
@@ -9466,7 +9466,7 @@
         "text": "This build ships the new Friends graph workspace and hardens desktop preview, diagnostics, and graph performance"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2305",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2305",
     "prNumbers": [
       279,
       285,
@@ -9483,22 +9483,22 @@
     "buildLinks": [
       {
         "version": "26.4.2300",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2300",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2300",
         "channel": "production"
       },
       {
         "version": "26.4.2301",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2301",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2301",
         "channel": "production"
       },
       {
         "version": "26.4.2303",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2303",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2303",
         "channel": "production"
       },
       {
         "version": "26.4.2305",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2305",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2305",
         "channel": "production"
       }
     ]
@@ -9545,7 +9545,7 @@
         "text": "Polishes settings jumps and hardens helper workflow stability"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2100",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2100",
     "prNumbers": [
       225,
       226,
@@ -9590,7 +9590,7 @@
     "buildLinks": [
       {
         "version": "26.4.2100",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2100",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2100",
         "channel": "production"
       }
     ]
@@ -9634,7 +9634,7 @@
         "text": "Refine settings section jump alignment, harden worktree helper flow, and harden helper session workflow"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2002-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2002-dev",
     "prNumbers": [
       253,
       254,
@@ -9660,12 +9660,12 @@
     "buildLinks": [
       {
         "version": "26.4.2001-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2001-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2001-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.2002-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.2002-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.2002-dev",
         "channel": "dev"
       }
     ]
@@ -9718,7 +9718,7 @@
         "text": "Map timeline scrubber"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1901-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1901-dev",
     "prNumbers": [
       239,
       240,
@@ -9738,12 +9738,12 @@
     "buildLinks": [
       {
         "version": "26.4.1900-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1900-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1900-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.1901-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1901-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1901-dev",
         "channel": "dev"
       }
     ]
@@ -9765,7 +9765,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1802-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1802-dev",
     "prNumbers": [
       233,
       235,
@@ -9778,12 +9778,12 @@
     "buildLinks": [
       {
         "version": "26.4.1800-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1800-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1800-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.1802-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1802-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1802-dev",
         "channel": "dev"
       }
     ]
@@ -9797,7 +9797,7 @@
     "features": [],
     "fixes": [],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1700-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1700-dev",
     "prNumbers": [
       225,
       226,
@@ -9811,7 +9811,7 @@
     "buildLinks": [
       {
         "version": "26.4.1700-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1700-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1700-dev",
         "channel": "dev"
       }
     ]
@@ -9829,7 +9829,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1602",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1602",
     "prNumbers": [
       213,
       215,
@@ -9843,12 +9843,12 @@
     "buildLinks": [
       {
         "version": "26.4.1600",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1600",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1600",
         "channel": "production"
       },
       {
         "version": "26.4.1602",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1602",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1602",
         "channel": "production"
       }
     ]
@@ -9869,7 +9869,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1601-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1601-dev",
     "prNumbers": [
       223,
       224
@@ -9880,7 +9880,7 @@
     "buildLinks": [
       {
         "version": "26.4.1601-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1601-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1601-dev",
         "channel": "dev"
       }
     ]
@@ -9908,7 +9908,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1501-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1501-dev",
     "prNumbers": [
       214,
       217,
@@ -9921,12 +9921,12 @@
     "buildLinks": [
       {
         "version": "26.4.1500-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1500-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1500-dev",
         "channel": "dev"
       },
       {
         "version": "26.4.1501-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1501-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1501-dev",
         "channel": "dev"
       }
     ]
@@ -9982,7 +9982,7 @@
         "text": "Content and documentation work"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1403-dev",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1403-dev",
     "prNumbers": [
       4,
       5,
@@ -10162,7 +10162,7 @@
     "buildLinks": [
       {
         "version": "26.4.1403-dev",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1403-dev",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1403-dev",
         "channel": "dev"
       }
     ]
@@ -10183,7 +10183,7 @@
     ],
     "fixes": [],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1400",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1400",
     "prNumbers": [
       208,
       209,
@@ -10197,7 +10197,7 @@
     "buildLinks": [
       {
         "version": "26.4.1400",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1400",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1400",
         "channel": "production"
       }
     ]
@@ -10231,7 +10231,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1300",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1300",
     "prNumbers": [
       206,
       207
@@ -10242,7 +10242,7 @@
     "buildLinks": [
       {
         "version": "26.4.1300",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1300",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1300",
         "channel": "production"
       }
     ]
@@ -10282,7 +10282,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1203",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1203",
     "prNumbers": [
       184,
       185,
@@ -10314,17 +10314,17 @@
     "buildLinks": [
       {
         "version": "26.4.1200",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1200",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1200",
         "channel": "production"
       },
       {
         "version": "26.4.1201",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1201",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1201",
         "channel": "production"
       },
       {
         "version": "26.4.1203",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1203",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1203",
         "channel": "production"
       }
     ]
@@ -10389,7 +10389,7 @@
         "text": "Provider health diagnostics and source management"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1100",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1100",
     "prNumbers": [
       156,
       158,
@@ -10414,7 +10414,7 @@
     "buildLinks": [
       {
         "version": "26.4.1100",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.1100",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.1100",
         "channel": "production"
       }
     ]
@@ -10442,7 +10442,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.900",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.900",
     "prNumbers": [
       158,
       175,
@@ -10455,7 +10455,7 @@
     "buildLinks": [
       {
         "version": "26.4.900",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.900",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.900",
         "channel": "production"
       }
     ]
@@ -10486,7 +10486,7 @@
         "text": "Sharper release messaging"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.301",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.301",
     "prNumbers": [
       172,
       173,
@@ -10499,12 +10499,12 @@
     "buildLinks": [
       {
         "version": "26.4.300",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.300",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.300",
         "channel": "production"
       },
       {
         "version": "26.4.301",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.301",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.301",
         "channel": "production"
       }
     ]
@@ -10557,7 +10557,7 @@
         "text": "Finalize qr landing page experience"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.109",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.109",
     "prNumbers": [
       150,
       151,
@@ -10589,42 +10589,42 @@
     "buildLinks": [
       {
         "version": "26.4.100",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.100",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.100",
         "channel": "production"
       },
       {
         "version": "26.4.101",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.101",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.101",
         "channel": "production"
       },
       {
         "version": "26.4.102",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.102",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.102",
         "channel": "production"
       },
       {
         "version": "26.4.103",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.103",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.103",
         "channel": "production"
       },
       {
         "version": "26.4.105",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.105",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.105",
         "channel": "production"
       },
       {
         "version": "26.4.107",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.107",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.107",
         "channel": "production"
       },
       {
         "version": "26.4.108",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.108",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.108",
         "channel": "production"
       },
       {
         "version": "26.4.109",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.4.109",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.4.109",
         "channel": "production"
       }
     ]
@@ -10645,7 +10645,7 @@
     ],
     "fixes": [],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.3100",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.3100",
     "prNumbers": [
       150,
       151
@@ -10656,7 +10656,7 @@
     "buildLinks": [
       {
         "version": "26.3.3100",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.3100",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.3100",
         "channel": "production"
       }
     ]
@@ -10688,7 +10688,7 @@
         "text": "Surface update download progress inside the Settings card"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.2402",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.2402",
     "prNumbers": [
       131,
       133,
@@ -10704,12 +10704,12 @@
     "buildLinks": [
       {
         "version": "26.3.2400",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.2400",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.2400",
         "channel": "production"
       },
       {
         "version": "26.3.2402",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.2402",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.2402",
         "channel": "production"
       }
     ]
@@ -10727,7 +10727,7 @@
     ],
     "fixes": [],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.1300",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.1300",
     "prNumbers": [
       136
     ],
@@ -10737,7 +10737,7 @@
     "buildLinks": [
       {
         "version": "26.3.1300",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.1300",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.1300",
         "channel": "production"
       }
     ]
@@ -10755,7 +10755,7 @@
     ],
     "fixes": [],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.1200",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.1200",
     "prNumbers": [
       143,
       144
@@ -10766,7 +10766,7 @@
     "buildLinks": [
       {
         "version": "26.3.1200",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.1200",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.1200",
         "channel": "production"
       }
     ]
@@ -10788,7 +10788,7 @@
       }
     ],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.1101",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.1101",
     "prNumbers": [
       141,
       142
@@ -10800,12 +10800,12 @@
     "buildLinks": [
       {
         "version": "26.3.1100",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.1100",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.1100",
         "channel": "production"
       },
       {
         "version": "26.3.1101",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.1101",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.1101",
         "channel": "production"
       }
     ]
@@ -10885,7 +10885,7 @@
         "text": "Archive toolbar with delete action and retention settings"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.1002",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.1002",
     "prNumbers": [
       6,
       7,
@@ -10997,17 +10997,17 @@
     "buildLinks": [
       {
         "version": "26.3.1000",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.1000",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.1000",
         "channel": "production"
       },
       {
         "version": "26.3.1001",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.1001",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.1001",
         "channel": "production"
       },
       {
         "version": "26.3.1002",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.1002",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.1002",
         "channel": "production"
       }
     ]
@@ -11042,7 +11042,7 @@
         "text": "Switch reqwest and tauri-plugin-updater to rustls-tls"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.904",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.904",
     "prNumbers": [
       118,
       119,
@@ -11061,12 +11061,12 @@
     "buildLinks": [
       {
         "version": "26.3.903",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.903",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.903",
         "channel": "production"
       },
       {
         "version": "26.3.904",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.904",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.904",
         "channel": "production"
       }
     ]
@@ -11087,7 +11087,7 @@
     ],
     "fixes": [],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.804",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.804",
     "prNumbers": [
       113,
       114,
@@ -11101,7 +11101,7 @@
     "buildLinks": [
       {
         "version": "26.3.804",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.804",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.804",
         "channel": "production"
       }
     ]
@@ -11142,7 +11142,7 @@
         "text": "Sample data seeding + fix PWA build and Automerge worker"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.703",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.703",
     "prNumbers": [
       98,
       102,
@@ -11164,12 +11164,12 @@
     "buildLinks": [
       {
         "version": "26.3.702",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.702",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.702",
         "channel": "production"
       },
       {
         "version": "26.3.703",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.703",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.703",
         "channel": "production"
       }
     ]
@@ -11183,7 +11183,7 @@
     "features": [],
     "fixes": [],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.601",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.601",
     "prNumbers": [
       101
     ],
@@ -11193,7 +11193,7 @@
     "buildLinks": [
       {
         "version": "26.3.601",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.601",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.601",
         "channel": "production"
       }
     ]
@@ -11300,7 +11300,7 @@
         "text": "Hardcoded local path from .cargo/config.toml removed"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.504",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.504",
     "prNumbers": [
       48,
       49,
@@ -11349,17 +11349,17 @@
     "buildLinks": [
       {
         "version": "26.3.502",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.502",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.502",
         "channel": "production"
       },
       {
         "version": "26.3.503",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.503",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.503",
         "channel": "production"
       },
       {
         "version": "26.3.504",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.504",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.504",
         "channel": "production"
       }
     ]
@@ -11402,7 +11402,7 @@
         "text": "Bulk unsubscribe and factory reset features"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.303",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.303",
     "prNumbers": [
       31,
       32,
@@ -11429,17 +11429,17 @@
     "buildLinks": [
       {
         "version": "26.3.300",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.300",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.300",
         "channel": "production"
       },
       {
         "version": "26.3.302",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.302",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.302",
         "channel": "production"
       },
       {
         "version": "26.3.303",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.303",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.303",
         "channel": "production"
       }
     ]
@@ -11460,7 +11460,7 @@
     ],
     "fixes": [],
     "followUps": [],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.200",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.200",
     "prNumbers": [
       6,
       7,
@@ -11479,7 +11479,7 @@
     "buildLinks": [
       {
         "version": "26.3.200",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.200",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.200",
         "channel": "production"
       }
     ]
@@ -11577,7 +11577,7 @@
         "text": "Redesign Get Freed modal with app links and downloads"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.104",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.104",
     "prNumbers": [
       4,
       5
@@ -11592,27 +11592,27 @@
     "buildLinks": [
       {
         "version": "26.3.100",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.100",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.100",
         "channel": "production"
       },
       {
         "version": "26.3.101",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.101",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.101",
         "channel": "production"
       },
       {
         "version": "26.3.102",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.102",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.102",
         "channel": "production"
       },
       {
         "version": "26.3.103",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.103",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.103",
         "channel": "production"
       },
       {
         "version": "26.3.104",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v26.3.104",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v26.3.104",
         "channel": "production"
       }
     ]
@@ -11662,7 +11662,7 @@
         "text": "Testing, diagnostics, and developer tooling"
       }
     ],
-    "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v0.2.0",
+    "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v0.2.0",
     "prNumbers": [],
     "builds": [
       "0.2.0"
@@ -11670,7 +11670,7 @@
     "buildLinks": [
       {
         "version": "0.2.0",
-        "htmlUrl": "https://github.com/freed-project/freed/releases/tag/v0.2.0",
+        "htmlUrl": "https://github.com/terran-labs/freed/releases/tag/v0.2.0",
         "channel": "production"
       }
     ]
