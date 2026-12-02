@@ -1074,7 +1074,7 @@ test("worktree-publish keeps the ordinary authenticated GitHub path available", 
   assertSuccess(result);
   assert.match(
     result.stdout,
-    /https:\/\/github.com\/terran-labs\/freed\/pull\/999/,
+    /^https:\/\/github\.com\/terran-labs\/freed\/pull\/999$/m,
   );
   const ghCalls = await readGhLog(fixture.ghLogFile);
   assert.ok(ghCalls.some((call) => call.args[1] === "create"));
@@ -1624,7 +1624,7 @@ test("worktree-publish creates a new draft PR when none exists", async (t) => {
   assertSuccess(result);
   assert.match(
     result.stdout,
-    /https:\/\/github.com\/terran-labs\/freed\/pull\/999/,
+    /^https:\/\/github\.com\/terran-labs\/freed\/pull\/999$/m,
   );
 
   const ghCalls = await readGhLog(fixture.ghLogFile);
