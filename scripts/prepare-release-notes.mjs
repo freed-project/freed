@@ -475,7 +475,7 @@ function compareReleases(a, b) {
 async function listPublishedReleases(channel) {
   const headers = githubHeaders();
   const releases = await fetchJson(
-    `${GITHUB_API}/repos/freed-project/freed/releases?per_page=100`,
+    `${GITHUB_API}/repos/terran-labs/freed/releases?per_page=100`,
     headers,
   );
 
@@ -496,7 +496,7 @@ async function listPublishedReleases(channel) {
 
 async function fetchPull(prNumber) {
   const headers = githubHeaders();
-  return fetchJson(`${GITHUB_API}/repos/freed-project/freed/pulls/${prNumber}`, headers);
+  return fetchJson(`${GITHUB_API}/repos/terran-labs/freed/pulls/${prNumber}`, headers);
 }
 
 function parseArguments(argv) {
