@@ -22,7 +22,7 @@ DECISION_ARGS=(check --worktree "$ROOT" --base origin/www)
 $READY && DECISION_ARGS+=(--required)
 "$NODE_BIN" "$SCRIPT_DIR/task-decisions.mjs" "${DECISION_ARGS[@]}"
 [[ -z "$(git status --porcelain)" ]] || { echo "Commit only the intended changes before publication." >&2; exit 1; }
-[[ "$(gh repo view --json nameWithOwner --jq .nameWithOwner)" == 'freed-project/freed' ]] || { echo "Expected the Freed repository." >&2; exit 1; }
+[[ "$(gh repo view --json nameWithOwner --jq .nameWithOwner)" == 'terran-labs/freed' ]] || { echo "Expected the Freed repository." >&2; exit 1; }
 git fetch origin www
 [[ "$(git rev-parse HEAD)" != "$(git rev-parse origin/www)" ]] || { echo "No task commits to publish." >&2; exit 1; }
 git merge-base --is-ancestor origin/www HEAD || { echo "Refresh this task branch from origin/www and validate affected changes." >&2; exit 1; }

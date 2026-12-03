@@ -55,7 +55,7 @@ Options:
 
 ## Adding Secrets to GitHub
 
-1. Go to `github.com/freed-project/freed/settings/secrets/actions`
+1. Go to `github.com/terran-labs/freed/settings/secrets/actions`
 2. Click "New repository secret"
 3. Add each secret listed above
 

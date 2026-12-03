@@ -52,7 +52,7 @@ export default function VisionVariants() {
               receive no control over your ranking.
             </p>
             <div className={styles.communityActions}>
-              <a className="btn-secondary" href="https://github.com/freed-project/freed"
+              <a className="btn-secondary" href="https://github.com/terran-labs/freed"
                 target="_blank" rel="noopener noreferrer"><FaGithub aria-hidden="true" />Explore the code</a>
             </div>
           </div>

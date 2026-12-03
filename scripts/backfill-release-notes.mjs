@@ -52,7 +52,7 @@ function parseArguments(argv) {
 
 async function fetchPublishedTags() {
   const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || maybeGhToken();
-  const response = await fetch("https://api.github.com/repos/freed-project/freed/releases?per_page=100", {
+  const response = await fetch("https://api.github.com/repos/terran-labs/freed/releases?per_page=100", {
     headers: {
       Accept: "application/vnd.github+json",
       "X-GitHub-Api-Version": "2022-11-28",

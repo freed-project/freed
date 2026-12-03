@@ -22,7 +22,7 @@ test("website publication requires private decisions and pushes only the verifie
   const body = path.join(root, "body.md"); fs.writeFileSync(body, "(AI Generated).\n\nSynthetic description.\n");
   const bin = path.join(root, "bin"); fs.mkdirSync(bin);
   const calls = path.join(root, "calls");
-  fs.writeFileSync(path.join(bin, "gh"), '#!/bin/sh\nprintf "%s\\n" "$*" >> "$GH_CALLS"\nif [ "$1" = repo ]; then echo freed-project/freed; fi\n', { mode: 0o700 });
+  fs.writeFileSync(path.join(bin, "gh"), '#!/bin/sh\nprintf "%s\\n" "$*" >> "$GH_CALLS"\nif [ "$1" = repo ]; then echo terran-labs/freed; fi\n', { mode: 0o700 });
   const run = () => spawnSync("bash", [path.join(scripts, "worktree-publish.sh"), "--title", "chore: fixture", "--body-file", body, "--ready"], { cwd: repo, encoding: "utf8", env: { ...process.env, NODE_BIN: process.execPath, GH_CALLS: calls, PATH: bin + path.delimiter + process.env.PATH } });
   const missing = run(); assert.notEqual(missing.status, 0); assert.match(missing.stderr, /nonempty/); assert.equal(fs.existsSync(calls), false);
   fs.writeFileSync(path.join(repo, "TASK-DECISIONS.local.md"), "private decision sentinel");

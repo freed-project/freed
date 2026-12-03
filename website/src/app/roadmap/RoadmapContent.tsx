@@ -708,7 +708,7 @@ const phases: Phase[] = [
       "The public home base: marketing site, QR gallery, legal docs, monorepo plumbing, CI/CD, and a protected newsletter flow.",
     status: "complete",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-1-FOUNDATION.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-1-FOUNDATION.md",
   },
   {
     number: 2,
@@ -717,7 +717,7 @@ const phases: Phase[] = [
       "RSS and X capture are live, with Freed Markdown import/export and batch library tools.",
     status: "complete",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-2-CAPTURE-SKILLS.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-2-CAPTURE-SKILLS.md",
   },
   {
     number: 3,
@@ -726,7 +726,7 @@ const phases: Phase[] = [
       "Save any link, read offline, and keep summaries and tags close at hand.",
     status: "current",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-3-SAVE-FOR-LATER.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-3-SAVE-FOR-LATER.md",
   },
   {
     number: 4,
@@ -735,7 +735,7 @@ const phases: Phase[] = [
       `The Library Core sync path is in active release validation. Freed Desktop keeps ${Number(24).toLocaleString()} closed SQLite backups on the device that created them. Google Drive carries immutable logical checkpoints and never receives SQLite, WAL, SHM, or rollback journal files. Complete off-device backup is still in progress and will combine logical checkpoints with content-addressed media. Drive now offers an explicit choice between Libraries and retains accepted data after interrupted checkpoint imports. Authenticated import and edit verification remains open. Dropbox remains gated while its provider work finishes, and iCloud remains open.`,
     status: "current",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-4-SYNC.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-4-SYNC.md",
   },
   {
     number: 5,
@@ -745,7 +745,7 @@ const phases: Phase[] = [
     status: "current",
     priority: true,
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-5-DESKTOP.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-5-DESKTOP.md",
   },
   {
     number: 6,
@@ -754,7 +754,7 @@ const phases: Phase[] = [
       "The mobile reader is live at app.freed.wtf, with legal gating, URL-backed navigation, offline reading, bug reporting, production or dev update channels, an anonymous read only showcase with a pre-generated Library, visible sample Library maintenance progress, and fail-closed OPFS SQLite recovery. Large imports report progress, interrupted imports retain the accepted database, and resets close participating storage workers. Physical iPhone acceptance remains open.",
     status: "current",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-6-PWA.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-6-PWA.md",
   },
   {
     number: 7,
@@ -763,7 +763,7 @@ const phases: Phase[] = [
       "Facebook and Instagram capture run through guarded Freed Desktop sessions, with feed pollution filtering, story capture, group controls, provider health, and sync backoff. Facebook login recognition has been repaired; signed-build login and sustained capture verification remain open.",
     status: "current",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-7-SOCIAL-CAPTURE.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-7-SOCIAL-CAPTURE.md",
   },
   {
     number: 8,
@@ -772,7 +772,7 @@ const phases: Phase[] = [
       "Friends turns scattered people into one local map: contact sync, identity matching, relationship context, reconnect nudges, and last-seen location views.",
     status: "current",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-8-FRIENDS.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-8-FRIENDS.md",
   },
   {
     number: 9,
@@ -781,7 +781,7 @@ const phases: Phase[] = [
       "Browser extensions for quick saves and Ulysses mode across Chrome, Firefox, and Safari.",
     status: "upcoming",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-9-BROWSER-EXTENSION.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-9-BROWSER-EXTENSION.md",
   },
   {
     number: 10,
@@ -790,7 +790,7 @@ const phases: Phase[] = [
       "Polish the edges: onboarding, stats, AI surfaces, plugins, community systems, and the final shell-level recovery fallback.",
     status: "upcoming",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-10-POLISH.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-10-POLISH.md",
   },
   {
     number: 11,
@@ -799,7 +799,7 @@ const phases: Phase[] = [
       'Run Freed headless with OpenClaw, or save voice notes from Omi with an intentional "Hey Freed" capture.',
     status: "upcoming",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-11-OPENCLAW.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-11-OPENCLAW.md",
   },
   {
     number: 12,
@@ -808,7 +808,7 @@ const phases: Phase[] = [
       "LinkedIn and YouTube are in. YouTube adds focused viewing, exact-video app handoff, followed-channel sync, and a private playlist for Premium downloads. Future work explores offline audio prepared by Freed Desktop and transferred over the local network or encrypted user cloud. Next up: Mozi, TikTok, Threads, Bluesky, and Reddit.",
     status: "current",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-12-ADDITIONAL-PLATFORMS.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-12-ADDITIONAL-PLATFORMS.md",
   },
   {
     number: 13,
@@ -817,7 +817,7 @@ const phases: Phase[] = [
       "Publish from your own site too. Read, save, and write on your own terms.",
     status: "upcoming",
     planLink:
-      "https://github.com/freed-project/freed/blob/dev/docs/PHASE-13-POSSE.md",
+      "https://github.com/terran-labs/freed/blob/dev/docs/PHASE-13-POSSE.md",
   },
 ];
 
@@ -1012,7 +1012,7 @@ export default function RoadmapContent() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="https://github.com/freed-project/freed"
+              href="https://github.com/terran-labs/freed"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-secondary"
