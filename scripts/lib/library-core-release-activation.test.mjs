@@ -190,7 +190,7 @@ function ownerApprovalFixture({
     releaseArtifactPath: "release-notes/releases/v26.7.2800-dev.json",
     releaseArtifactProposalDigest: proposalDigest,
     releaseTag: "v26.7.2800-dev",
-    repository: "freed-project/freed",
+    repository: "terran-labs/freed",
     schemaVersion: 1,
     transitionSetDigest: sha256Digest({
       schemaVersion: 1,
@@ -198,7 +198,7 @@ function ownerApprovalFixture({
     }),
     ...bindingOverrides,
   })} -->`;
-  const reference = `https://github.com/freed-project/freed/pull/${pullNumber}#issuecomment-${commentId}`;
+  const reference = `https://github.com/terran-labs/freed/pull/${pullNumber}#issuecomment-${commentId}`;
   const pull = {
     number: pullNumber,
     state: "open",
@@ -206,18 +206,18 @@ function ownerApprovalFixture({
     base: {
       ref: "dev",
       sha: "b".repeat(40),
-      repo: { full_name: "freed-project/freed" },
+      repo: { full_name: "terran-labs/freed" },
     },
     head: {
       sha: "c".repeat(40),
-      repo: { full_name: "freed-project/freed" },
+      repo: { full_name: "terran-labs/freed" },
     },
     ...pullOverrides,
   };
   const comment = {
     id: commentId,
     html_url: reference,
-    issue_url: `https://api.github.com/repos/freed-project/freed/issues/${pullNumber}`,
+    issue_url: `https://api.github.com/repos/terran-labs/freed/issues/${pullNumber}`,
     user: { login: "AubreyF", type: "User" },
     author_association: "CONTRIBUTOR",
     body: [
@@ -263,7 +263,7 @@ function releaseArtifactFor(activation, overrides = {}) {
 
 test("GitHub approval reads disable ambient curl configuration", () => {
   let request = null;
-  const value = fetchGithubJson("repos/freed-project/freed/pulls/1205", {
+  const value = fetchGithubJson("repos/terran-labs/freed/pulls/1205", {
     resolveToken: () => "fixture-token",
     execFile: (command, args, options) => {
       request = { command, args, options };
@@ -540,7 +540,7 @@ test("GitHub approval references still require an authenticated owner comment", 
         releaseArtifact: proposalArtifact,
         commentOverrides: {
           html_url:
-            "https://github.com/freed-project/freed/pull/1205#issuecomment-9002",
+            "https://github.com/terran-labs/freed/pull/1205#issuecomment-9002",
         },
       }),
       /not an authenticated owner comment/,
@@ -555,7 +555,7 @@ test("GitHub approval references still require an authenticated owner comment", 
           base: {
             ref: "main",
             sha: "b".repeat(40),
-            repo: { full_name: "freed-project/freed" },
+            repo: { full_name: "terran-labs/freed" },
           },
         },
       }),
@@ -570,7 +570,7 @@ test("GitHub approval references still require an authenticated owner comment", 
         pullOverrides: {
           base: {
             ref: "dev",
-            repo: { full_name: "freed-project/freed" },
+            repo: { full_name: "terran-labs/freed" },
           },
         },
       }),
@@ -586,7 +586,7 @@ test("GitHub approval references still require an authenticated owner comment", 
           base: {
             ref: "dev",
             sha: "not-a-commit",
-            repo: { full_name: "freed-project/freed" },
+            repo: { full_name: "terran-labs/freed" },
           },
         },
       }),
@@ -1304,7 +1304,7 @@ test("release artifact approval projection ignores only the decision", () => {
   decisionChanged.source.libraryCoreActivation.decision = {
     state: "owner_approved",
     ownerApprovalReference:
-      "https://github.com/freed-project/freed/pull/1205#issuecomment-9001",
+      "https://github.com/terran-labs/freed/pull/1205#issuecomment-9001",
     approvedInspectionDigest: inspected.inspectionDigest,
     approvedReleaseArtifactDigest: proposalDigest,
   };
@@ -1409,11 +1409,11 @@ test("owner approval rejects pull request movement during evidence loading", () 
     base: {
       ref: "dev",
       sha: "c".repeat(40),
-      repo: { full_name: "freed-project/freed" },
+      repo: { full_name: "terran-labs/freed" },
     },
     head: {
       sha: "a".repeat(40),
-      repo: { full_name: "freed-project/freed" },
+      repo: { full_name: "terran-labs/freed" },
     },
   };
   assert.doesNotThrow(() =>
@@ -1428,7 +1428,7 @@ test("owner approval rejects pull request movement during evidence loading", () 
     { ...before, merged_at: "2026-07-28T12:00:00Z" },
     {
       ...before,
-      base: { ref: "main", repo: { full_name: "freed-project/freed" } },
+      base: { ref: "main", repo: { full_name: "terran-labs/freed" } },
     },
     {
       ...before,

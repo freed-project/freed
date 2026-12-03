@@ -159,7 +159,7 @@ describe("private security report API", () => {
         new Response(
           JSON.stringify({
             html_url:
-              "https://github.com/freed-project/freed/security/advisories/GHSA-abcd-1234-efgh",
+              "https://github.com/terran-labs/freed/security/advisories/GHSA-abcd-1234-efgh",
           }),
           { status: 201 },
         ),
@@ -197,7 +197,7 @@ describe("private security report API", () => {
     });
     const reportRequest = fetchMock.mock.calls[1]!;
     expect(reportRequest[0]).toBe(
-      "https://api.github.com/repos/freed-project/freed/security-advisories",
+      "https://api.github.com/repos/terran-labs/freed/security-advisories",
     );
     const reportBody = JSON.parse(String(reportRequest[1]?.body));
     expect(reportBody.summary).toBe("Sensitive failure");

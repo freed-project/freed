@@ -66,7 +66,7 @@ test("bug report export actions track private diagnostics", async ({ app, ipc })
         contentType: "application/json",
         body: JSON.stringify({
           advisoryUrl:
-            "https://github.com/freed-project/freed/security/advisories/GHSA-abcd-1234-efgh",
+            "https://github.com/terran-labs/freed/security/advisories/GHSA-abcd-1234-efgh",
         }),
       });
     },

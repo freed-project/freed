@@ -245,7 +245,7 @@ async function createPublishFixture(
     0,
   );
   await fs.writeFile(path.join(worktree, "TASK-DECISIONS.local.md"), "Synthetic task: no material trade-offs.\n");
-  const canonicalOrigin = "https://github.com/freed-project/freed.git";
+  const canonicalOrigin = "https://github.com/terran-labs/freed.git";
   assert.equal(
     run("git", ["remote", "set-url", "origin", canonicalOrigin], {
       cwd: worktree,
@@ -280,7 +280,7 @@ fs.appendFileSync(logFile, JSON.stringify({
 
 if (args[0] === "api") {
   const endpoint = args[1];
-  if (endpoint.startsWith("repos/freed-project/freed/pulls/")) {
+  if (endpoint.startsWith("repos/terran-labs/freed/pulls/")) {
     const patch = args.includes("PATCH");
     state.metadataReads = (state.metadataReads || 0) + (patch ? 0 : 1);
     if ((patch && state.failMetadataPatch) || (!patch && state.failMetadataRead === state.metadataReads)) {
@@ -299,7 +299,7 @@ if (args[0] === "api") {
     const head = execFileSync("/usr/bin/git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim();
     const branch = execFileSync("/usr/bin/git", ["branch", "--show-current"], { encoding: "utf8" }).trim();
     const pr = state.prList?.[0] || {};
-    const repo = { full_name: "freed-project/freed" };
+    const repo = { full_name: "terran-labs/freed" };
     const override = (!patch && state.metadataOverrides?.[state.metadataReads - 1]) || {};
     const response = {
       number: pr.number, state: "open", draft: pr.isDraft,
@@ -315,7 +315,7 @@ if (args[0] === "api") {
     process.stdout.write(state.malformedMetadataRead === state.metadataReads && !patch ? (state.malformedMetadataOutput ?? "{") : JSON.stringify(response));
     process.exit(0);
   }
-  const commentListMatch = endpoint.match(/^repos\\/freed-project\\/freed\\/issues\\/(\\d+)\\/comments$/);
+  const commentListMatch = endpoint.match(/^repos\\/terran-labs\\/freed\\/issues\\/(\\d+)\\/comments$/);
   if (commentListMatch) {
     if (args.includes("--method") && args[args.indexOf("--method") + 1] === "POST") {
       if (state.failCommentPost) {
@@ -393,7 +393,7 @@ if (args[1] === "list") {
 }
 
 if (args[1] === "create") {
-  const url = state.createUrl || "https://github.com/freed-project/freed/pull/999";
+  const url = state.createUrl || "https://github.com/terran-labs/freed/pull/999";
   const number = Number.parseInt(url.split("/").at(-1), 10);
   state.prList = [{
     number,
@@ -433,7 +433,7 @@ if (args[1] === "view") {
     number: pr.number,
     url: pr.url,
     headRepository: { name: "freed" },
-    headRepositoryOwner: { login: "freed-project" },
+    headRepositoryOwner: { login: "terran-labs" },
     headRefOid: state.viewHead || (state.prViewCallCount <= (state.staleHeadReads || 0) ? "a".repeat(40) : headRefOid),
     headRefName,
     baseRefName: state.viewBase || "dev",
@@ -480,7 +480,7 @@ process.exit(1);
     .digest("hex");
   const publisherScope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: await fs.realpath(worktree),
     branch: "fix/worktree-publish-test",
     base: "dev",
@@ -815,7 +815,7 @@ async function readGhLog(logFile) {
       .map((line) => JSON.parse(line))
       // The doctor preflight probes `gh --version`; these assertions only
       // care about the publish flow's PR interactions.
-      .filter((call) => call.args[0] === "pr" || call.args[1]?.startsWith("repos/freed-project/freed/pulls/"))
+      .filter((call) => call.args[0] === "pr" || call.args[1]?.startsWith("repos/terran-labs/freed/pulls/"))
   );
 }
 
@@ -1074,7 +1074,7 @@ test("worktree-publish keeps the ordinary authenticated GitHub path available", 
   assertSuccess(result);
   assert.match(
     result.stdout,
-    /https:\/\/github.com\/freed-project\/freed\/pull\/999/,
+    /^https:\/\/github\.com\/terran-labs\/freed\/pull\/999$/m,
   );
   const ghCalls = await readGhLog(fixture.ghLogFile);
   assert.ok(ghCalls.some((call) => call.args[1] === "create"));
@@ -1226,7 +1226,7 @@ test("worktree-publish refreshes origin/dev before direct main validation", asyn
     JSON.stringify({
       prList: [],
       viewBase: "main",
-      createUrl: "https://github.com/freed-project/freed/pull/1002",
+      createUrl: "https://github.com/terran-labs/freed/pull/1002",
     }),
   );
   const result = run(
@@ -1270,7 +1270,7 @@ test("worktree-publish refreshes origin/dev before direct main validation", asyn
       prList: [
         {
           number: 1002,
-          url: "https://github.com/freed-project/freed/pull/1002",
+          url: "https://github.com/terran-labs/freed/pull/1002",
           isDraft: false,
           headRefOid: publishedHead,
           baseRefName: "main",
@@ -1344,7 +1344,7 @@ test("worktree-publish converts an existing ready PR back to draft and updates i
         prList: [
           {
             number: 253,
-            url: "https://github.com/freed-project/freed/pull/253",
+            url: "https://github.com/terran-labs/freed/pull/253",
             isDraft: false,
           },
         ],
@@ -1382,7 +1382,7 @@ test("worktree-publish converts an existing ready PR back to draft and updates i
   assertSuccess(result);
   assert.match(
     result.stdout,
-    /Updated draft PR: https:\/\/github.com\/freed-project\/freed\/pull\/253/,
+    /Updated draft PR: https:\/\/github.com\/terran-labs\/freed\/pull\/253/,
   );
 
   const headMessage = run("git", ["log", "-1", "--pretty=%s"], {
@@ -1400,7 +1400,7 @@ test("worktree-publish converts an existing ready PR back to draft and updates i
     "ready",
     "253",
     "--repo",
-    "freed-project/freed",
+    "terran-labs/freed",
     "--undo",
   ]);
   const editCall = ghCalls.find(isMetadataPatch);
@@ -1422,7 +1422,7 @@ test("worktree-publish updates an existing draft PR without toggling it", async 
         prList: [
           {
             number: 251,
-            url: "https://github.com/freed-project/freed/pull/251",
+            url: "https://github.com/terran-labs/freed/pull/251",
             isDraft: true,
           },
         ],
@@ -1455,7 +1455,7 @@ test("worktree-publish updates an existing draft PR without toggling it", async 
   assertSuccess(result);
   assert.match(
     result.stdout,
-    /Updated draft PR: https:\/\/github.com\/freed-project\/freed\/pull\/251/,
+    /Updated draft PR: https:\/\/github.com\/terran-labs\/freed\/pull\/251/,
   );
 
   const ghCalls = await readGhLog(fixture.ghLogFile);
@@ -1498,7 +1498,7 @@ test("worktree-publish reconciles only stale heads after a successful push", asy
         JSON.stringify({
           prList: [{
             number: 251,
-            url: "https://github.com/freed-project/freed/pull/251",
+            url: "https://github.com/terran-labs/freed/pull/251",
             isDraft: true,
             headRefOid: "a".repeat(40),
           }],
@@ -1549,7 +1549,7 @@ test("worktree-publish refuses an existing PR retargeted after lookup", async (t
       prList: [
         {
           number: 254,
-          url: "https://github.com/freed-project/freed/pull/254",
+          url: "https://github.com/terran-labs/freed/pull/254",
           isDraft: true,
         },
       ],
@@ -1624,7 +1624,7 @@ test("worktree-publish creates a new draft PR when none exists", async (t) => {
   assertSuccess(result);
   assert.match(
     result.stdout,
-    /https:\/\/github.com\/freed-project\/freed\/pull\/999/,
+    /^https:\/\/github\.com\/terran-labs\/freed\/pull\/999$/m,
   );
 
   const ghCalls = await readGhLog(fixture.ghLogFile);
@@ -1988,7 +1988,7 @@ test(
     const capabilityId = `publisher-main-release-${nowMs}`;
     const scope = {
       schemaVersion: 2,
-      repo: "freed-project/freed",
+      repo: "terran-labs/freed",
       worktree: await fs.realpath(fixture.worktree),
       branch: "chore/release-v26.7.1001",
       base: "main",
@@ -2033,7 +2033,7 @@ test(
       JSON.stringify({
         prList: [],
         viewBase: "main",
-        createUrl: "https://github.com/freed-project/freed/pull/1001",
+        createUrl: "https://github.com/terran-labs/freed/pull/1001",
       }),
     );
 
@@ -2102,7 +2102,7 @@ test(
     const capabilityId = `publisher-main-head-${nowMs}`;
     const scope = {
       schemaVersion: 2,
-      repo: "freed-project/freed",
+      repo: "terran-labs/freed",
       worktree: await fs.realpath(fixture.worktree),
       branch: "chore/promote-dev-to-main-head-check",
       base: "main",
@@ -2795,7 +2795,7 @@ test("worktree-publish treats a provider file renamed outside the provider tree 
   state.prList = [
     {
       number: 999,
-      url: "https://github.com/freed-project/freed/pull/999",
+      url: "https://github.com/terran-labs/freed/pull/999",
       isDraft: true,
     },
   ];
@@ -2910,7 +2910,7 @@ test("worktree-publish retires owner-confirmed provider approval packets", async
       prList: [
         {
           number: 1003,
-          url: "https://github.com/freed-project/freed/pull/1003",
+          url: "https://github.com/terran-labs/freed/pull/1003",
           isDraft: false,
         },
       ],
@@ -3438,7 +3438,7 @@ test("worktree-publish reconciles only stale provider post-push heads", async (t
           prList: [
             {
               number: 321,
-              url: "https://github.com/freed-project/freed/pull/321",
+              url: "https://github.com/terran-labs/freed/pull/321",
               isDraft: true,
             },
           ],
@@ -3491,7 +3491,7 @@ test("worktree-publish reconciles only stale provider post-push heads", async (t
           .filter(({ args }) => args[1] === "view")
           .every(
             ({ args }) =>
-              args[args.indexOf("--repo") + 1] === "freed-project/freed",
+              args[args.indexOf("--repo") + 1] === "terran-labs/freed",
           ),
       );
       const pushed = run(
@@ -3533,7 +3533,7 @@ test("worktree-publish restores draft and stops when a provider PR becomes ready
       prList: [
         {
           number: 321,
-          url: "https://github.com/freed-project/freed/pull/321",
+          url: "https://github.com/terran-labs/freed/pull/321",
           isDraft: true,
         },
       ],
@@ -3589,7 +3589,7 @@ test("worktree-publish refuses to push when an existing provider PR cannot be ve
       prList: [
         {
           number: 321,
-          url: "https://github.com/freed-project/freed/pull/321",
+          url: "https://github.com/terran-labs/freed/pull/321",
           isDraft: false,
         },
       ],
@@ -3770,7 +3770,7 @@ test("worktree-publish promotes a provider branch to ready on the Gate 1 artifac
   state.prList = [
     {
       number: 999,
-      url: "https://github.com/freed-project/freed/pull/999",
+      url: "https://github.com/terran-labs/freed/pull/999",
       isDraft: true,
     },
   ];
@@ -3861,7 +3861,7 @@ test("worktree-publish rejects a Gate 1 artifact scoped to the wrong provider", 
   state.prList = [
     {
       number: 999,
-      url: "https://github.com/freed-project/freed/pull/999",
+      url: "https://github.com/terran-labs/freed/pull/999",
       isDraft: true,
     },
   ];
@@ -3941,7 +3941,7 @@ test("worktree-publish promotes a provider branch to ready and binds exactly one
       prList: [
         {
           number: 321,
-          url: "https://github.com/freed-project/freed/pull/321",
+          url: "https://github.com/terran-labs/freed/pull/321",
           isDraft: true,
         },
       ],
@@ -4056,7 +4056,7 @@ test("worktree-publish --ready promotes an existing draft PR after updating it",
         prList: [
           {
             number: 321,
-            url: "https://github.com/freed-project/freed/pull/321",
+            url: "https://github.com/terran-labs/freed/pull/321",
             isDraft: true,
           },
         ],
@@ -4094,7 +4094,7 @@ test("worktree-publish --ready promotes an existing draft PR after updating it",
   const readyCalls = ghCalls.filter((call) => call.args[1] === "ready");
   assert.deepEqual(
     readyCalls.map((call) => call.args),
-    [["pr", "ready", "321", "--repo", "freed-project/freed"]],
+    [["pr", "ready", "321", "--repo", "terran-labs/freed"]],
   );
   const editIndex = ghCalls.findIndex(isMetadataPatch);
   const readyIndex = ghCalls.findIndex((call) => call.args[1] === "ready");
@@ -4115,7 +4115,7 @@ test("worktree-publish rolls a PR back to draft when GitHub does not apply the r
         prList: [
           {
             number: 321,
-            url: "https://github.com/freed-project/freed/pull/321",
+            url: "https://github.com/terran-labs/freed/pull/321",
             isDraft: true,
           },
         ],
@@ -4151,8 +4151,8 @@ test("worktree-publish rolls a PR back to draft when GitHub does not apply the r
   assert.deepEqual(
     readyCalls.map((call) => call.args),
     [
-      ["pr", "ready", "321", "--repo", "freed-project/freed"],
-      ["pr", "ready", "321", "--repo", "freed-project/freed", "--undo"],
+      ["pr", "ready", "321", "--repo", "terran-labs/freed"],
+      ["pr", "ready", "321", "--repo", "terran-labs/freed", "--undo"],
     ],
   );
   assert.ok(
@@ -4206,9 +4206,9 @@ test("worktree-publish REST metadata preserves bytes and fails without retry or 
   const identityChanges = [
     { number: 999 },
     { head: { ref: "other" } },
-    { head: { ref: "fix/worktree-publish-test", sha: "a".repeat(40), repo: { full_name: "freed-project/freed" } } },
+    { head: { ref: "fix/worktree-publish-test", sha: "a".repeat(40), repo: { full_name: "terran-labs/freed" } } },
     { head: { repo: { full_name: "foreign/freed" } } },
-    { base: { ref: "main", repo: { full_name: "freed-project/freed" } } },
+    { base: { ref: "main", repo: { full_name: "terran-labs/freed" } } },
     { base: { ref: "dev", repo: { full_name: "foreign/freed" } } },
     { state: "closed" },
     { draft: false },
@@ -4272,7 +4272,7 @@ test("worktree-publish REST metadata preserves bytes and fails without retry or 
         providerArgs = ["--provider-risk-review-artifact", review.path];
       }
       await fs.writeFile(fixture.ghStateFile, JSON.stringify({
-        prList: [{ number: 251, url: "https://github.com/freed-project/freed/pull/251", isDraft: scenario.initialDraft ?? true }],
+        prList: [{ number: 251, url: "https://github.com/terran-labs/freed/pull/251", isDraft: scenario.initialDraft ?? true }],
         ...scenario.state,
         invalidateFileOnMetadataRead: scenario.revoke,
         metadataAuthorityFile: review?.path,
@@ -4303,7 +4303,7 @@ test("worktree-publish REST metadata preserves bytes and fails without retry or 
         // Prove JSON validation ran, rather than Node accepting a CLI option.
         assert.match(result.stderr, /SyntaxError/);
         const methods = calls
-          .filter(({ args }) => args[1] === "repos/freed-project/freed/pulls/251")
+          .filter(({ args }) => args[1] === "repos/terran-labs/freed/pulls/251")
           .map((call) => isMetadataPatch(call) ? "PATCH" : "GET");
         assert.deepEqual(methods, scenario.reads === 1 ? ["GET"] : ["GET", "PATCH", "GET"]);
         assert.equal(state.title, scenario.reads === 1 ? undefined : title);

@@ -208,7 +208,7 @@ test("release publication delegates one exact tag to the trusted App publisher",
   );
   assert.match(
     releasePublish,
-    /validate-release-tag-authority\.mjs --repo=freed-project\/freed/,
+    /validate-release-tag-authority\.mjs --repo=terran-labs\/freed/,
   );
   assert.match(
     releasePublish,

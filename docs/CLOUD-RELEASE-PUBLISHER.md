@@ -23,13 +23,13 @@ The controller validates clean candidate data, exact protected tip, reviewed sou
 ## Verified dev activation
 
 The cloud route has completed DEV publication. Controller runs
-[37247128125](https://github.com/freed-project/freed/actions/runs/37247128125)
-and [37349575394](https://github.com/freed-project/freed/actions/runs/37349575394)
+[37247128125](https://github.com/terran-labs/freed/actions/runs/37247128125)
+and [37349575394](https://github.com/terran-labs/freed/actions/runs/37349575394)
 succeeded using reviewed controller commit
-[`...1efebd6f`](https://github.com/freed-project/freed/commit/4fddf2404f94af1b4495cab6ed273e141efebd6f).
+[`...1efebd6f`](https://github.com/terran-labs/freed/commit/4fddf2404f94af1b4495cab6ed273e141efebd6f).
 The latter published `v26.10.403-dev` from candidate
-[`...f852787d`](https://github.com/freed-project/freed/commit/a8791d8681f4cc714f5d0689f45ca556f852787d).
-Its [release build](https://github.com/freed-project/freed/actions/runs/37350297388)
+[`...f852787d`](https://github.com/terran-labs/freed/commit/a8791d8681f4cc714f5d0689f45ca556f852787d).
+Its [release build](https://github.com/terran-labs/freed/actions/runs/37350297388)
 succeeded, and the public release includes macOS ARM and Intel bundles,
 updater signatures and `latest.json`. Evidence was checked on October 5, 2026.
 

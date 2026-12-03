@@ -292,7 +292,7 @@
           "runs": 2
         }
       },
-      "source": "https://github.com/freed-project/freed/actions/runs/37204078126 (attempt 1), commit e8cc2660af3291b415cfecb29e299c29f08dddb1; two successful measurements per tooling shard. Unit seconds are attributable JUnit durations; suite seconds sum shard wall times, not parallel lane elapsed time."
+      "source": "https://github.com/terran-labs/freed/actions/runs/37204078126 (attempt 1), commit e8cc2660af3291b415cfecb29e299c29f08dddb1; two successful measurements per tooling shard. Unit seconds are attributable JUnit durations; suite seconds sum shard wall times, not parallel lane elapsed time."
     },
     "automation-control": {
       "seconds": 5208,
@@ -1313,7 +1313,7 @@
           "runs": 2
         }
       },
-      "source": "https://github.com/freed-project/freed/actions/runs/37204078126 (attempt 1), commit e8cc2660af3291b415cfecb29e299c29f08dddb1; two successful measurements per tooling shard. Unit seconds are attributable JUnit durations; suite seconds sum shard wall times, not parallel lane elapsed time."
+      "source": "https://github.com/terran-labs/freed/actions/runs/37204078126 (attempt 1), commit e8cc2660af3291b415cfecb29e299c29f08dddb1; two successful measurements per tooling shard. Unit seconds are attributable JUnit durations; suite seconds sum shard wall times, not parallel lane elapsed time."
     },
     "kernel-guard-cutover": {
       "seconds": 3889.6,
@@ -1646,7 +1646,7 @@
           "runs": 2
         }
       },
-      "source": "https://github.com/freed-project/freed/actions/runs/37204078126 (attempt 1), commit e8cc2660af3291b415cfecb29e299c29f08dddb1; two successful measurements per tooling shard. Unit seconds are attributable JUnit durations; suite seconds sum shard wall times, not parallel lane elapsed time."
+      "source": "https://github.com/terran-labs/freed/actions/runs/37204078126 (attempt 1), commit e8cc2660af3291b415cfecb29e299c29f08dddb1; two successful measurements per tooling shard. Unit seconds are attributable JUnit durations; suite seconds sum shard wall times, not parallel lane elapsed time."
     },
     "nightly-self-improve": {
       "seconds": 3394.4,
@@ -2075,7 +2075,7 @@
           "runs": 2
         }
       },
-      "source": "https://github.com/freed-project/freed/actions/runs/37204078126 (attempt 1), commit e8cc2660af3291b415cfecb29e299c29f08dddb1; two successful measurements per tooling shard. Unit seconds are attributable JUnit durations; suite seconds sum shard wall times, not parallel lane elapsed time."
+      "source": "https://github.com/terran-labs/freed/actions/runs/37204078126 (attempt 1), commit e8cc2660af3291b415cfecb29e299c29f08dddb1; two successful measurements per tooling shard. Unit seconds are attributable JUnit durations; suite seconds sum shard wall times, not parallel lane elapsed time."
     },
     "outcome-ledger-repair": {
       "seconds": 11643.8,
@@ -2524,7 +2524,7 @@
           "runs": 2
         }
       },
-      "source": "https://github.com/freed-project/freed/actions/runs/37204078126 (attempt 1), commit e8cc2660af3291b415cfecb29e299c29f08dddb1; two successful measurements per tooling shard. Unit seconds are attributable JUnit durations; suite seconds sum shard wall times, not parallel lane elapsed time."
+      "source": "https://github.com/terran-labs/freed/actions/runs/37204078126 (attempt 1), commit e8cc2660af3291b415cfecb29e299c29f08dddb1; two successful measurements per tooling shard. Unit seconds are attributable JUnit durations; suite seconds sum shard wall times, not parallel lane elapsed time."
     }
   }
 }

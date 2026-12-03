@@ -7,10 +7,10 @@ import {
 } from "./validate-release-tag-authority.mjs";
 
 test("release tag authority arguments accept only owner and repository", () => {
-  assert.equal(parseArgs([]).repo, "freed-project/freed");
+  assert.equal(parseArgs([]).repo, "terran-labs/freed");
   assert.equal(
-    parseArgs(["--repo=freed-project/freed"]).repo,
-    "freed-project/freed",
+    parseArgs(["--repo=terran-labs/freed"]).repo,
+    "terran-labs/freed",
   );
   assert.throws(() => parseArgs(["--repo", "freed"]), /owner\/repository/);
 });
@@ -31,7 +31,7 @@ test("live release tag authority loader resolves the named ruleset", () => {
     });
   };
   assert.deepEqual(
-    loadLiveReleaseTagRulesets("freed-project/freed", {
+    loadLiveReleaseTagRulesets("terran-labs/freed", {
       exec,
       githubCli: "/opt/homebrew/bin/gh",
     }).map((ruleset) => ruleset.id),
@@ -52,7 +52,7 @@ test("live release tag authority loader fails when provisioning is absent", () =
   const exec = () => JSON.stringify([]);
   assert.throws(
     () =>
-      loadLiveReleaseTagRulesets("freed-project/freed", {
+      loadLiveReleaseTagRulesets("terran-labs/freed", {
         exec,
         githubCli: "/fixture/gh",
       }),

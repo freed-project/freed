@@ -18,7 +18,7 @@ import {
   readShowcaseMediaCatalog,
 } from "./lib/release-showcase-assets.mjs";
 
-const repository = "freed-project/freed";
+const repository = "terran-labs/freed";
 const tag = "v26.9.0500";
 const checkoutSha = "a".repeat(40);
 const captureContract = {
@@ -139,7 +139,7 @@ test("finalization rejects symlinked assets and mismatched capture identity", as
     /GITHUB_REF/,
   );
   assert.throws(
-    () => resolveShowcaseReleaseIdentity({ repository: "freed-project/freed/extra", tag }),
+    () => resolveShowcaseReleaseIdentity({ repository: "terran-labs/freed/extra", tag }),
     /owner\/repository/,
   );
   const tagMismatch = await fixture(t, { releaseTag: "v26.9.0499" });

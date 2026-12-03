@@ -120,7 +120,7 @@ function testingFlags(testKeyPath = keyPath) {
 }
 
 function identityArgs(
-  repo = "freed-project/freed",
+  repo = "terran-labs/freed",
   testKeyPath = keyPath,
 ) {
   return [
@@ -136,7 +136,7 @@ function identityArgs(
 
 function publishArgs(overrides = {}) {
   const values = {
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree,
     tag,
     channel: "dev",
@@ -222,7 +222,7 @@ before(async () => {
         schemaVersion: 1,
         purpose: "freed-release-tag-publisher-binding",
         status: "active",
-        repo: "freed-project/freed",
+        repo: "terran-labs/freed",
         appId: 123456,
         appSlug: "freed-release-publisher",
         publisherPath: host,
@@ -257,7 +257,7 @@ before(async () => {
   git(["add", "."], worktree);
   git(["commit", "-m", "test: release receipt"], worktree);
   git(
-    ["remote", "add", "origin", "https://github.com/freed-project/freed.git"],
+    ["remote", "add", "origin", "https://github.com/terran-labs/freed.git"],
     worktree,
   );
   commit = git(["rev-parse", "HEAD"], worktree);
@@ -280,16 +280,16 @@ before(async () => {
         external_url: "https://freed.wtf",
         events: [],
         permissions: { contents: "write", metadata: "read" },
-        owner: { login: "freed-project", type: "Organization" },
+        owner: { login: "terran-labs", type: "Organization" },
       });
     }
     if (
       request.method === "GET" &&
-      url.pathname === "/repos/freed-project/freed/installation"
+      url.pathname === "/repos/terran-labs/freed/installation"
     ) {
       return json(response, 200, {
         id: 42,
-        account: { login: "freed-project", type: "Organization" },
+        account: { login: "terran-labs", type: "Organization" },
         repository_selection: "selected",
         permissions: { contents: "write", metadata: "read" },
         suspended_at: null,
@@ -311,7 +311,7 @@ before(async () => {
     ) {
       return json(response, 200, {
         total_count: 1,
-        repositories: [{ full_name: "freed-project/freed" }],
+        repositories: [{ full_name: "terran-labs/freed" }],
       });
     }
     if (request.method === "DELETE" && url.pathname === "/installation/token") {
@@ -321,14 +321,14 @@ before(async () => {
     }
     if (
       request.method === "GET" &&
-      url.pathname === "/repos/freed-project/freed/git/ref/heads/dev"
+      url.pathname === "/repos/terran-labs/freed/git/ref/heads/dev"
     ) {
       return json(response, 200, { object: { type: "commit", sha: commit } });
     }
     if (
       request.method === "GET" &&
       url.pathname ===
-        `/repos/freed-project/freed/contents/release-notes/releases/${tag}.json`
+        `/repos/terran-labs/freed/contents/release-notes/releases/${tag}.json`
     ) {
       assert.equal(url.searchParams.get("ref"), commit);
       return json(response, 200, {
@@ -338,7 +338,7 @@ before(async () => {
     }
     if (
       request.method === "GET" &&
-      url.pathname === `/repos/freed-project/freed/git/ref/tags/${tag}`
+      url.pathname === `/repos/terran-labs/freed/git/ref/tags/${tag}`
     ) {
       if (tagCreated && postCreateReadMissesRemaining > 0) {
         postCreateReadMissesRemaining -= 1;
@@ -350,7 +350,7 @@ before(async () => {
     }
     if (
       request.method === "POST" &&
-      url.pathname === "/repos/freed-project/freed/git/tags"
+      url.pathname === "/repos/terran-labs/freed/git/tags"
     ) {
       assert.deepEqual(body, {
         message: `Freed release ${tag}`,
@@ -363,7 +363,7 @@ before(async () => {
     }
     if (
       request.method === "POST" &&
-      url.pathname === "/repos/freed-project/freed/git/refs"
+      url.pathname === "/repos/terran-labs/freed/git/refs"
     ) {
       assert.deepEqual(body, {
         ref: `refs/tags/${tag}`,
@@ -374,7 +374,7 @@ before(async () => {
     }
     if (
       request.method === "GET" &&
-      url.pathname === `/repos/freed-project/freed/git/tags/${tagObjectSha}`
+      url.pathname === `/repos/terran-labs/freed/git/tags/${tagObjectSha}`
     ) {
       return json(response, 200, {
         tag,
@@ -521,7 +521,7 @@ test(
         const beforeRequests = requests.length;
         const result = await runHost([
           "verify-installation",
-          ...identityArgs("freed-project/freed", candidate),
+          ...identityArgs("terran-labs/freed", candidate),
         ]);
         assert.equal(result.status, 1, candidate);
         assert.equal(requests.length, beforeRequests, candidate);
@@ -558,12 +558,12 @@ test(
       "freed-release-tag-publisher-installation-readiness",
     );
     assert.equal(value.appName, "Freed Release Publisher");
-    assert.equal(value.appOwnerLogin, "freed-project");
+    assert.equal(value.appOwnerLogin, "terran-labs");
     assert.deepEqual(value.appPermissions, {
       contents: "write",
       metadata: "read",
     });
-    assert.deepEqual(value.repositories, ["freed-project/freed"]);
+    assert.deepEqual(value.repositories, ["terran-labs/freed"]);
     assert.doesNotMatch(result.stdout + result.stderr, new RegExp(secretToken));
   },
 );
@@ -574,7 +574,7 @@ test(
   async () => {
     const result = await runHost([
       "verify-installation",
-      ...identityArgs("freed-project/not-freed"),
+      ...identityArgs("terran-labs/not-freed"),
     ]);
     assert.equal(result.status, 1);
     assert.match(result.stderr, /do not match the root-owned App binding/);
@@ -648,8 +648,8 @@ test(
       .filter((item) => item.method === "POST")
       .map((item) => item.url);
     assert.ok(
-      mutationOrder.indexOf("/repos/freed-project/freed/git/tags") <
-        mutationOrder.indexOf("/repos/freed-project/freed/git/refs"),
+      mutationOrder.indexOf("/repos/terran-labs/freed/git/tags") <
+        mutationOrder.indexOf("/repos/terran-labs/freed/git/refs"),
     );
     assert.doesNotMatch(result.stdout + result.stderr, new RegExp(secretToken));
   },

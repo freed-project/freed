@@ -24,7 +24,7 @@ const request = {
   receipt_sha256: "b".repeat(64),
 };
 const policy = () => ({
-  repository: "freed-project/freed",
+  repository: "terran-labs/freed",
   ref: "refs/heads/release-controller",
   sha: "a".repeat(40),
   approvedSha: "a".repeat(40),
@@ -145,7 +145,7 @@ test("cloud inbox cannot forge owner identity or substitute immutable request co
     created_at: new Date().toISOString(),
     event: "push",
     actor: { login: "AubreyF", id: 2789037 },
-    head_repository: { full_name: "freed-project/freed" },
+    head_repository: { full_name: "terran-labs/freed" },
     head_branch: "release-requests/demo",
     head_sha: "c".repeat(40),
   };

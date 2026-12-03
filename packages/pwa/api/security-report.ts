@@ -4,7 +4,7 @@ import { redactSensitiveText } from "../../shared/src/redact-sensitive.js";
 
 const GITHUB_API = "https://api.github.com";
 const GITHUB_API_VERSION = "2026-03-10";
-const REPOSITORY_OWNER = "freed-project";
+const REPOSITORY_OWNER = "terran-labs";
 const REPOSITORY_NAME = "freed";
 const MAX_REQUEST_BYTES = 64 * 1024;
 const MAX_TITLE_LENGTH = 256;

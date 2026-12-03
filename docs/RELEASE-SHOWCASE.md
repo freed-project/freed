@@ -81,7 +81,7 @@ horizontal rule in README.md.
 Once its release asset exists and has passed public verification, use:
 
 ```markdown
-![Freed in Scriptorium](https://github.com/freed-project/freed/releases/latest/download/freed-showcase-scriptorium.webp)
+![Freed in Scriptorium](https://github.com/terran-labs/freed/releases/latest/download/freed-showcase-scriptorium.webp)
 ```
 
 Verify that URL against the new Scriptorium asset on every production release.

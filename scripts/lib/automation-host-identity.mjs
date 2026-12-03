@@ -13,7 +13,7 @@ export const AUTOMATION_HOST_PROFILE_PATH = path.join(
   "automation-host.json",
 );
 export const PRIMARY_AUTOMATION_HOST_ROLE = "primary-automation-host";
-export const CANONICAL_AUTOMATION_REPOSITORY = "freed-project/freed";
+export const CANONICAL_AUTOMATION_REPOSITORY = "terran-labs/freed";
 export const MAX_AUTOMATION_HOST_RECORD_BYTES = 16 * 1024;
 
 const UUID_PATTERN =

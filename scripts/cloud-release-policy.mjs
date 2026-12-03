@@ -14,7 +14,7 @@ import {
   RELEASE_TAG_IMMUTABILITY_RULESET_NAME,
 } from "./sync-github-rulesets.mjs";
 
-export const REPOSITORY = "freed-project/freed";
+export const REPOSITORY = "terran-labs/freed";
 export const REPOSITORY_ID = 1143010014;
 export const OWNER_ID = 2789037;
 export const RESPONSE_WORKFLOW =

@@ -8,7 +8,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   propose:
-    if: github.repository == 'freed-project/freed' && github.ref == 'refs/heads/dev' && github.actor == 'AubreyF' && github.actor_id == '2789037' && github.triggering_actor == 'AubreyF' && github.run_attempt == 1
+    if: github.repository == 'terran-labs/freed' && github.ref == 'refs/heads/dev' && github.actor == 'AubreyF' && github.actor_id == '2789037' && github.triggering_actor == 'AubreyF' && github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:

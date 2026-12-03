@@ -56,7 +56,7 @@ Every contribution should make Freed more useful, more transparent, or more trus
 
 ```bash
 # Clone the repo
-git clone https://github.com/freed-project/freed.git
+git clone https://github.com/terran-labs/freed.git
 cd freed
 
 # Install dependencies (website)

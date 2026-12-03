@@ -18,8 +18,8 @@ export const RELEASE_TAG_PUBLISHER_CONFIG =
 export const RELEASE_TAG_INSTALLATION_READINESS_PURPOSE =
   "freed-release-tag-publisher-installation-readiness";
 
-const RELEASE_REPO = "freed-project/freed";
-const RELEASE_ACCOUNT = "freed-project";
+const RELEASE_REPO = "terran-labs/freed";
+const RELEASE_ACCOUNT = "terran-labs";
 const MAXIMUM_CONFIG_BYTES = 32 * 1_024;
 const MAXIMUM_PUBLISHER_BYTES = 64 * 1_024 * 1_024;
 const RELEASE_TAG_PUBLISHER_CONFIG_KEYS = [

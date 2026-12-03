@@ -55,7 +55,7 @@ function conversion() {
     external_url: "https://freed.wtf",
     permissions: { contents: "write", metadata: "read" },
     events: [],
-    owner: { id: 257444947, login: "freed-project", type: "Organization" },
+    owner: { id: 80140026, login: "terran-labs", type: "Organization" },
     pem,
     client_secret: "client-secret-must-not-survive",
     webhook_secret: "webhook-secret-must-not-survive",
@@ -66,21 +66,21 @@ function installationReadiness() {
   return {
     schemaVersion: 1,
     purpose: "freed-release-tag-publisher-installation-readiness",
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     appId: 123456,
     appSlug: "freed-release-publisher",
     appName: "Freed Release Publisher",
     appExternalUrl: "https://freed.wtf",
-    appOwnerLogin: "freed-project",
+    appOwnerLogin: "terran-labs",
     appOwnerType: "Organization",
     appPermissions: { contents: "write", metadata: "read" },
     appEvents: [],
     installationId: 42,
-    accountLogin: "freed-project",
+    accountLogin: "terran-labs",
     accountType: "Organization",
     repositorySelection: "selected",
     permissions: { contents: "write", metadata: "read" },
-    repositories: ["freed-project/freed"],
+    repositories: ["terran-labs/freed"],
   };
 }
 
@@ -104,7 +104,7 @@ test("release App manifest is private, event-free, and Contents-only", () => {
     name: "Freed Release Publisher",
     url: "https://freed.wtf",
     description:
-      "Creates one reviewed immutable release tag for freed-project/freed.",
+      "Creates one reviewed immutable release tag for terran-labs/freed.",
     redirect_url: "http://127.0.0.1:43123/github-app/callback",
     public: false,
     default_permissions: { contents: "write" },
@@ -118,7 +118,7 @@ test("release App manifest is private, event-free, and Contents-only", () => {
   });
   assert.match(
     html,
-    /organizations\/freed-project\/settings\/apps\/new\?state=/,
+    /organizations\/terran-labs\/settings\/apps\/new\?state=/,
   );
   assert.match(html, /method="post"/);
   assert.doesNotMatch(html, /hook_attributes|inactive-webhook/);
@@ -129,7 +129,7 @@ test("installed App verification has a hard native deadline", () => {
   const calls = [];
   const result = verifyInstalledReleaseApp(
     {
-      repo: "freed-project/freed",
+      repo: "terran-labs/freed",
       appId: 123456,
       appSlug: "freed-release-publisher",
     },
@@ -402,10 +402,10 @@ test("completed creation writes and logs only nonsecret App identity", async (t)
     installationUrl.pathname,
     "/apps/freed-release-publisher/installations/new",
   );
-  assert.equal(installationUrl.searchParams.get("target_id"), "257444947");
+  assert.equal(installationUrl.searchParams.get("target_id"), "80140026");
   assert.deepEqual(result, {
     status: "ready",
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     appId: 123456,
     appSlug: "freed-release-publisher",
     installationId: 42,
@@ -427,11 +427,11 @@ test("completed creation writes and logs only nonsecret App identity", async (t)
   assert.deepEqual(JSON.parse(persisted), {
     schemaVersion: 1,
     purpose: "freed-release-github-app-identity",
-    organization: "freed-project",
-    repo: "freed-project/freed",
+    organization: "terran-labs",
+    repo: "terran-labs/freed",
     appId: 123456,
     appSlug: "freed-release-publisher",
-    ownerId: 257444947,
+    ownerId: 80140026,
   });
 });
 

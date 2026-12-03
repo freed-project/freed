@@ -276,7 +276,7 @@ private func loadBinding(_ path: String) throws -> PublisherBinding {
   guard binding.schemaVersion == 1,
     binding.purpose == "freed-release-tag-publisher-binding",
     ["active", "pending"].contains(binding.status),
-    binding.repo == "freed-project/freed",
+    binding.repo == "terran-labs/freed",
     binding.appId > 0,
     !binding.appSlug.isEmpty
   else {
@@ -551,7 +551,7 @@ private func installationContext(
     app["events"] as? [String] == [],
     app["permissions"] as? [String: String] == expectedAppPermissions,
     let owner = app["owner"] as? [String: Any],
-    owner["login"] as? String == "freed-project",
+    owner["login"] as? String == "terran-labs",
     owner["type"] as? String == "Organization"
   else {
     try fail("The local credential does not authenticate the exact private Freed Release Publisher App.")
@@ -620,7 +620,7 @@ private func installationContext(
         appSlug: binding.appSlug,
         appName: "Freed Release Publisher",
         appExternalUrl: "https://freed.wtf",
-        appOwnerLogin: "freed-project",
+        appOwnerLogin: "terran-labs",
         appOwnerType: "Organization",
         appPermissions: expectedAppPermissions,
         appEvents: [],

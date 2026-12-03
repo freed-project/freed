@@ -2727,7 +2727,7 @@ test("exported publisher head binding rejects live lease expiry", () => {
   const expiredAcquiredAtMs = Date.now() - 31 * 60_000;
   const scope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: realpathSync(stateRoot),
     branch: "fix/live-bind-expiry",
     base: "dev",
@@ -4079,7 +4079,7 @@ test("factory claim freshness covers trusted launcher transit and stays bounded"
         estimatedMinutes: 30,
         githubIssue: {
           number: issueNumber,
-          url: `https://github.com/freed-project/freed/issues/${issueNumber}`,
+          url: `https://github.com/terran-labs/freed/issues/${issueNumber}`,
         },
       },
       nowMs: baseMs + offset,
@@ -4118,7 +4118,7 @@ test("factory claim freshness covers trusted launcher transit and stays bounded"
         claimId: `${taskId}-claim`,
         githubIssue: {
           number: issueNumber,
-          url: `https://github.com/freed-project/freed/issues/${issueNumber}`,
+          url: `https://github.com/terran-labs/freed/issues/${issueNumber}`,
         },
         custodyEpoch: 1,
         hostId: "linux-one",
@@ -4220,7 +4220,7 @@ test("task-scoped factory claims survive retries, fence custody, and release exa
       estimatedMinutes: 30,
       githubIssue: {
         number: 1465,
-        url: "https://github.com/freed-project/freed/issues/1465",
+        url: "https://github.com/terran-labs/freed/issues/1465",
       },
     },
     nowMs: nowMs + 1,
@@ -4255,7 +4255,7 @@ test("task-scoped factory claims survive retries, fence custody, and release exa
       claimId: "factory-claim-one",
       githubIssue: {
         number: 1465,
-        url: "https://github.com/freed-project/freed/issues/1465",
+        url: "https://github.com/terran-labs/freed/issues/1465",
       },
       custodyEpoch: 1,
       hostId: "linux-one",
@@ -6363,7 +6363,7 @@ test("current lease acquisition events require exact credential-specific structu
         publisherCapabilityId: "publisher-exact-lifetime",
         scope: {
           schemaVersion: 2,
-          repo: "freed-project/freed",
+          repo: "terran-labs/freed",
           worktree: realpathSync(stateRoot),
           branch: "fix/exact-publisher-lifetime",
           base: "dev",
@@ -7257,7 +7257,7 @@ test("retained release replay follows a later publisher bind transaction", () =>
   const nowMs = Date.parse("2026-07-19T23:30:00Z");
   const scope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: realpathSync(stateRoot),
     branch: "fix/release-reacquire-bind",
     base: "dev",
@@ -8340,7 +8340,7 @@ test("historical publisher scope validation is path-independent and enforces bin
   const nowMs = Date.parse("2026-07-18T20:00:00Z");
   const scope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: scopeWorktree,
     branch: "fix/historical-publisher-scope",
     base: "dev",
@@ -8444,7 +8444,7 @@ test("publisher receipts, retired authority, health, and exact replay survive wo
   t.after(() => rmSync(scopeWorktree, { recursive: true, force: true }));
   const scope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: scopeWorktree,
     branch: "fix/publisher-receipt-scope",
     base: "dev",
@@ -8560,7 +8560,7 @@ test("every lease mutation and completed replay fails closed on unrelated invali
     const stateRoot = temporaryStateRoot();
     const scope = {
       schemaVersion: 2,
-      repo: "freed-project/freed",
+      repo: "terran-labs/freed",
       worktree: realpathSync(stateRoot),
       branch: `fix/${label}`,
       base: "dev",
@@ -11513,7 +11513,7 @@ test("publisher lease has a fixed absolute lifetime", () => {
   const nowMs = Date.parse("2026-07-10T15:00:00Z");
   const scope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: realpathSync(stateRoot),
     branch: "fix/publisher-scope-test",
     base: "dev",
@@ -11600,7 +11600,7 @@ test("publisher capability binds the caller-owned lease operation and token dige
   const nowMs = Date.parse("2026-07-10T15:10:00Z");
   const scope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: realpathSync(stateRoot),
     branch: "fix/publisher-capability-binding",
     base: "dev",
@@ -11701,7 +11701,7 @@ test("publisher scope binds distinct governed main modes", () => {
   const releaseStateRoot = temporaryStateRoot();
   const releaseScope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: realpathSync(releaseStateRoot),
     branch: "chore/release-v26.7.1001",
     base: "main",
@@ -11795,7 +11795,7 @@ test("publisher acquisition rejects reusable credentials, tampering, permissive 
   const nowMs = Date.parse("2026-07-10T15:30:00Z");
   const scope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: realpathSync(stateRoot),
     branch: "fix/publisher-capability-test",
     base: "dev",
@@ -15849,7 +15849,7 @@ test("all four lease mutations recover the final native WAL exchange window", ()
     const stateRoot = temporaryStateRoot();
     const scope = {
       schemaVersion: 2,
-      repo: "freed-project/freed",
+      repo: "terran-labs/freed",
       worktree: realpathSync(stateRoot),
       branch: "fix/native-exchange-bind",
       base: "dev",
@@ -16158,7 +16158,7 @@ test("one-use credential and release intermediates recover real process loss", (
     const publisherRoot = temporaryStateRoot();
     const scope = {
       schemaVersion: 2,
-      repo: "freed-project/freed",
+      repo: "terran-labs/freed",
       worktree: realpathSync(publisherRoot),
       branch: "fix/lease-process-loss",
       base: "dev",
@@ -16300,7 +16300,7 @@ test("lease acquisition binds file-backed authorization to one admitted inode", 
     const token = `credential-inode-publisher-${"x".repeat(40)}`;
     const scope = {
       schemaVersion: 2,
-      repo: "freed-project/freed",
+      repo: "terran-labs/freed",
       worktree: realpathSync(stateRoot),
       branch: "fix/credential-inode",
       base: "dev",
@@ -16623,7 +16623,7 @@ test("all four lease mutations recover post-state failure with one exact event",
   const publisherRoot = temporaryStateRoot();
   const scope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: realpathSync(publisherRoot),
     branch: "fix/lease-bind-recovery",
     base: "dev",
@@ -16691,7 +16691,7 @@ test("post-state acquisition recovery does not depend on mutable capability stor
     const token = `post-state-publisher-${"x".repeat(40)}`;
     const scope = {
       schemaVersion: 2,
-      repo: "freed-project/freed",
+      repo: "terran-labs/freed",
       worktree: realpathSync(stateRoot),
       branch: "fix/post-state-credential-recovery",
       base: "dev",
@@ -16879,7 +16879,7 @@ test("historical credential paths are lexical while prepared recovery rejects sy
     const stateRoot = temporaryStateRoot();
     const scope = {
       schemaVersion: 2,
-      repo: "freed-project/freed",
+      repo: "terran-labs/freed",
       worktree: realpathSync(stateRoot),
       branch: "fix/completed-publisher-credential-symlink",
       base: "dev",
@@ -16948,7 +16948,7 @@ test("historical credential paths are lexical while prepared recovery rejects sy
       const stateRoot = temporaryStateRoot();
       const scope = {
         schemaVersion: 2,
-        repo: "freed-project/freed",
+        repo: "terran-labs/freed",
         worktree: realpathSync(stateRoot),
         branch: `fix/prepared-publisher-${fixture.label.replaceAll(" ", "-")}`,
         base: "dev",
@@ -17057,7 +17057,7 @@ test("completed acquire and bind receipts replay after later heartbeats", () => 
   const publisherRoot = temporaryStateRoot();
   const scope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: realpathSync(publisherRoot),
     branch: "fix/lease-bind-replay",
     base: "dev",
@@ -17129,7 +17129,7 @@ test("already-bound publisher head records and replays every durable phase", () 
     const stateRoot = temporaryStateRoot();
     const scope = {
       schemaVersion: 2,
-      repo: "freed-project/freed",
+      repo: "terran-labs/freed",
       worktree: realpathSync(stateRoot),
       branch: `fix/already-bound-${index.toLocaleString()}`,
       base: "dev",
@@ -17305,7 +17305,7 @@ test("audited lease operations never reinterpret missing replay receipts", () =>
   const publisherRoot = temporaryStateRoot();
   const scope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: realpathSync(publisherRoot),
     branch: "fix/missing-bind-receipt",
     base: "dev",
@@ -17424,7 +17424,7 @@ test("one-use lease capability rollback requires exclusive source identity", () 
   const nowMs = Date.parse("2026-07-10T22:00:00Z");
   const scope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: realpathSync(stateRoot),
     branch: "fix/lease-capability-rollback",
     base: "dev",
@@ -17495,7 +17495,7 @@ test("one-use capability and expired takeover roll back before state commit", ()
   const publisherRoot = temporaryStateRoot();
   const scope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: realpathSync(publisherRoot),
     branch: "fix/lease-capability-recovery",
     base: "dev",
@@ -17687,7 +17687,7 @@ test("heartbeat bind and release replay exact results after response loss", () =
   const publisherRoot = temporaryStateRoot();
   const scope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: realpathSync(publisherRoot),
     branch: "fix/lease-bind-response-loss",
     base: "dev",
@@ -20412,7 +20412,7 @@ test("a foreign pending event stage preserves one-use capability paths before pr
   const token = `foreign-stage-one-use-pre-wal-${"x".repeat(40)}`;
   const scope = {
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: realpathSync(stateRoot),
     branch: "fix/foreign-stage-one-use-pre-wal",
     base: "dev",
@@ -22954,7 +22954,7 @@ test("publisher expiry diagnostics preserve admission, commit, and rollback fail
       const paths = automationControlPaths(stateRoot);
       const scope = {
         schemaVersion: 2,
-        repo: "freed-project/freed",
+        repo: "terran-labs/freed",
         worktree: realpathSync(stateRoot),
         branch: "fix/publisher-expiry-diagnostic",
         base: "dev",

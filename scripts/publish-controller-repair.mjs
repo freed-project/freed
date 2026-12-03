@@ -4,7 +4,7 @@ import { pathToFileURL } from "node:url";
 
 // One reviewed repair, not an arbitrary controller write capability. Both blobs
 // already exist in the selected product commit; no candidate code is executed.
-const repository = "freed-project/freed";
+const repository = "terran-labs/freed";
 const base = "4fddf2404f94af1b4495cab6ed273e141efebd6f";
 const expectedTree = "631fcc881fd4aa9dee6b0bf33da8fcc59c955f05";
 const branch = "fix/controller-activation-history-review";
@@ -35,7 +35,7 @@ export async function publishControllerRepair({ env = process.env, api }) {
     env.GITHUB_RUN_ATTEMPT !== "1"
   ) {
     throw new Error(
-      "Requires an original owner dispatch from dev in freed-project/freed",
+      "Requires an original owner dispatch from dev in terran-labs/freed",
     );
   }
   const requireBase = async () => {

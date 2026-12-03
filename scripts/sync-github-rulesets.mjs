@@ -442,14 +442,14 @@ export function verifyReleaseAppReadiness({
     );
   }
   if (
-    installation.account?.login !== "freed-project" ||
+    installation.account?.login !== "terran-labs" ||
     installation.account?.type !== "Organization" ||
     installation.target_type !== "Organization" ||
     installation.repository_selection !== "selected" ||
     JSON.stringify(installation.events ?? []) !== JSON.stringify([])
   ) {
     throw new Error(
-      `Release App ${releaseAppSlug} must be an event-free selected-repository installation owned by freed-project.`,
+      `Release App ${releaseAppSlug} must be an event-free selected-repository installation owned by terran-labs.`,
     );
   }
   if (native.installationId !== installation.id) {
@@ -744,7 +744,7 @@ function findReleaseTagPublisherReadinessEvidence(
 export function parseArgs(argv) {
   const args = {
     apply: false,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     rulesetDir: DEFAULT_RULESET_DIR,
     branch: null,
     publisherLogin: null,

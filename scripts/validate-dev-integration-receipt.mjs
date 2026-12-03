@@ -11,7 +11,7 @@ import {
 } from "./lib/cargo-lock-release.mjs";
 import { isReleaseOnlyFile } from "./release-promotion-shared.mjs";
 
-const DEFAULT_REPOSITORY = "freed-project/freed";
+const DEFAULT_REPOSITORY = "terran-labs/freed";
 const DEFAULT_BRANCH = "dev";
 const DEFAULT_WORKFLOW = "ci.yml";
 const BLOCKING_CONCLUSIONS = new Set([

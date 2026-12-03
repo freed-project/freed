@@ -59,7 +59,7 @@ function fixtureTaskManifest(revision = 1) {
           estimatedMinutes: 120,
           githubIssue: {
             number: 1107,
-            url: "https://github.com/freed-project/freed/issues/1107",
+            url: "https://github.com/terran-labs/freed/issues/1107",
           },
         },
       },
@@ -106,7 +106,7 @@ function fixedReaders() {
       branch: "feat/status",
       detached: false,
       dirty: false,
-      originUrl: "https://github.com/freed-project/freed.git",
+      originUrl: "https://github.com/terran-labs/freed.git",
     }),
     actorBindings: () => ({
       health: "healthy",
@@ -244,7 +244,7 @@ test("repository status invokes local git readers only", () => {
     ["symbolic-ref --quiet --short HEAD", "dev\n"],
     [
       "config --get remote.origin.url",
-      "https://github.com/freed-project/freed.git\n",
+      "https://github.com/terran-labs/freed.git\n",
     ],
     ["status --porcelain=v1 --untracked-files=normal", ""],
   ]);
@@ -333,7 +333,7 @@ test("shape-correct forged outcomes are rejected without matching control histor
 test("next action permits only the exact nonbehavioral status repair under stale outcomes", () => {
   const issue = {
     number: 1107,
-    url: "https://github.com/freed-project/freed/issues/1107",
+    url: "https://github.com/terran-labs/freed/issues/1107",
   };
   const statusTask = {
     taskId: "github-issue-1107",
@@ -385,7 +385,7 @@ test("authority failures block behavioral and provider-visible action advice", (
       behavioral: true,
       githubIssue: {
         number: 1200,
-        url: "https://github.com/freed-project/freed/issues/1200",
+        url: "https://github.com/terran-labs/freed/issues/1200",
       },
     },
   };

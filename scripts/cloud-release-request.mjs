@@ -17,7 +17,7 @@ const CANDIDATE_ONLY = Symbol("read-only candidate admission");
 
 export const CONTROLLER_BRANCH = "release-controller";
 export const PUBLISHER_ENVIRONMENT = "release-publisher";
-const REPO = "freed-project/freed";
+const REPO = "terran-labs/freed";
 
 // Admission tier: protects channel/ref/source/digest and controller authority.
 export function validateRequest(value) {

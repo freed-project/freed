@@ -7,7 +7,7 @@ permissions:
   actions: write
 jobs:
   request:
-    if: github.repository == 'freed-project/freed' && github.actor == 'AubreyF' && github.actor_id == '2789037' && github.triggering_actor == 'AubreyF' && github.run_attempt == 1
+    if: github.repository == 'terran-labs/freed' && github.actor == 'AubreyF' && github.actor_id == '2789037' && github.triggering_actor == 'AubreyF' && github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -16,7 +16,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           node --input-type=module <<'JS'
-          const repo="freed-project/freed";
+          const repo="terran-labs/freed";
           const api=async(route,options={})=>{
             const response=await fetch(`https://api.github.com/repos/${repo}/${route}`,{...options,headers:{Authorization:`Bearer ${process.env.GH_TOKEN}`,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28",...options.headers}});
             if(!response.ok) throw new Error(`Cloud request API failed: ${response.status}`);

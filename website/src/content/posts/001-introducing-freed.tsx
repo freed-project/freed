@@ -81,7 +81,7 @@ export default definePost(
     <ul>
       <li>
         <strong>
-          <a href="https://github.com/freed-project/freed">Star the repo</a>
+          <a href="https://github.com/terran-labs/freed">Star the repo</a>
           <span className="mx-2">⭐</span>
         </strong>{" "}
         It signals that this matters and helps others find it.
@@ -95,7 +95,7 @@ export default definePost(
       </li>
       <li>
         <strong>
-          <a href="https://github.com/freed-project/freed/blob/dev/CONTRIBUTING.md">
+          <a href="https://github.com/terran-labs/freed/blob/dev/CONTRIBUTING.md">
             Contribute
           </a>
           <span className="mx-2">🛠️</span>

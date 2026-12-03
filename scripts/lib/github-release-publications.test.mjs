@@ -152,7 +152,7 @@ test("GitHub release reads fail closed without authenticated access", () => {
 test("GitHub commit ancestry accepts an exact ahead comparison", () => {
   let request = null;
   const isAncestor = readGithubCommitAncestry({
-    repository: "freed-project/freed",
+    repository: "terran-labs/freed",
     fromRef: FROM_SHA,
     toRef: TO_SHA,
     environment: { GH_TOKEN: "fixture-token" },

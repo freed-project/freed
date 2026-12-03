@@ -32,7 +32,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: github.repository == 'freed-project/freed' && github.ref == 'refs/heads/release-controller'
+    if: github.repository == 'terran-labs/freed' && github.ref == 'refs/heads/release-controller'
     runs-on: macos-latest
     timeout-minutes: 15
     environment: release-publisher
@@ -113,7 +113,7 @@ jobs:
           if [[ "$RELEASE_CHANNEL" == dev ]]; then BRANCH=dev; fi
           cd "$GITHUB_WORKSPACE/candidate"
           node "$GITHUB_WORKSPACE/controller/scripts/release-tag-publisher.mjs" publish \
-            --repo freed-project/freed --worktree "$GITHUB_WORKSPACE/candidate" \
+            --repo terran-labs/freed --worktree "$GITHUB_WORKSPACE/candidate" \
             --tag "$RELEASE_TAG" --channel "$RELEASE_CHANNEL" \
             --commit "$RELEASE_SOURCE_SHA" --branch "$BRANCH" \
             --release-file "release-notes/releases/$RELEASE_TAG.json" \

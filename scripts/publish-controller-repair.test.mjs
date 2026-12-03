@@ -9,7 +9,7 @@ const tree = "631fcc881fd4aa9dee6b0bf33da8fcc59c955f05";
 const head = "a".repeat(40);
 const branch = "fix/controller-activation-history-review";
 const env = {
-  GITHUB_REPOSITORY: "freed-project/freed",
+  GITHUB_REPOSITORY: "terran-labs/freed",
   GITHUB_EVENT_NAME: "workflow_dispatch",
   GITHUB_REF: "refs/heads/dev",
   GITHUB_ACTOR: "AubreyF",
@@ -38,7 +38,7 @@ function fixture(override = () => undefined) {
     if (route === "pulls")
       return {
         number: 999,
-        html_url: "https://github.com/freed-project/freed/pull/999",
+        html_url: "https://github.com/terran-labs/freed/pull/999",
         user: { login: "github-actions[bot]" },
         head: { sha: head },
         base: { ref: "release-controller" },

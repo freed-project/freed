@@ -96,7 +96,7 @@ string-coerced counts and a false completion label. All 21 asset and release
 governance tests pass, including both public URL variants for interim releases.
 This does not claim the corpus has reached its target.
 
-Read-only `validate-release-tag-authority.mjs` passed for `freed-project/freed`.
+Read-only `validate-release-tag-authority.mjs` passed for `terran-labs/freed`.
 `release-tag-publisher.mjs verify-installation` also passed, confirming the
 dedicated Freed Release Publisher App installation and repository scope.
 These checks do not create a tag, approve a source snapshot, or publish a build.

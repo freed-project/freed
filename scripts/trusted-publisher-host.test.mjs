@@ -193,7 +193,7 @@ async function createFixture({ launcherMode = "capture" } = {}) {
   await git(seedRoot, ["push", "-q", "origin", "dev:main"]);
 
   await git(candidateRoot, ["init", "-q"]);
-  const canonicalOrigin = "https://github.com/freed-project/freed.git";
+  const canonicalOrigin = "https://github.com/terran-labs/freed.git";
   await git(candidateRoot, ["remote", "add", "origin", canonicalOrigin]);
   await git(candidateRoot, [
     "config",

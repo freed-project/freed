@@ -11,7 +11,7 @@ permissions:
   pull-requests: read
 jobs:
   policy-evidence:
-    if: github.repository == 'freed-project/freed'
+    if: github.repository == 'terran-labs/freed'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -22,7 +22,7 @@ jobs:
           node --input-type=module <<'JS'
           import { appendFileSync } from "node:fs";
           const api = async route => {
-            const response = await fetch(`https://api.github.com/repos/freed-project/freed/${route}`, { headers: { Authorization: `Bearer ${process.env.GH_TOKEN}`, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" } });
+            const response = await fetch(`https://api.github.com/repos/terran-labs/freed/${route}`, { headers: { Authorization: `Bearer ${process.env.GH_TOKEN}`, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" } });
             if (!response.ok) throw new Error(`Read-only policy evidence API status ${response.status}`);
             return response.json();
           };

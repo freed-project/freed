@@ -171,7 +171,7 @@ export default function PrivacyContent() {
                 Every claim in this policy is verifiable by reading the code.
                 Freed is MIT licensed and{" "}
                 <a
-                  href="https://github.com/freed-project/freed"
+                  href="https://github.com/terran-labs/freed"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-text-primary underline hover:no-underline transition-colors"
@@ -237,7 +237,7 @@ export default function PrivacyContent() {
                 </Link>{" "}
                 section. You can also see the full change history in the{" "}
                 <a
-                  href="https://github.com/freed-project/freed"
+                  href="https://github.com/terran-labs/freed"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-text-primary underline hover:no-underline transition-colors"
@@ -256,7 +256,7 @@ export default function PrivacyContent() {
               <p>
                 Questions about privacy? Open an issue on{" "}
                 <a
-                  href="https://github.com/freed-project/freed"
+                  href="https://github.com/terran-labs/freed"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-text-primary underline hover:no-underline transition-colors"

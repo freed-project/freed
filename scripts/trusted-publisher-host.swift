@@ -782,7 +782,7 @@ private func buildPublisherScope(
     directory: canonicalCandidate,
     homeDirectory: homeDirectory
   )
-  guard origin == "https://github.com/freed-project/freed.git" else {
+  guard origin == "https://github.com/terran-labs/freed.git" else {
     throw HostFailure("the candidate origin is not the canonical Freed repository")
   }
   let branch = try runCommand(
@@ -798,7 +798,7 @@ private func buildPublisherScope(
   let canonicalBaseSha = try runCommand(
     executable: trusted.githubCLIPath,
     arguments: [
-      "api", "repos/freed-project/freed/git/ref/heads/\(base)", "--jq", ".object.sha",
+      "api", "repos/terran-labs/freed/git/ref/heads/\(base)", "--jq", ".object.sha",
     ],
     directory: canonicalCandidate,
     homeDirectory: homeDirectory
@@ -810,7 +810,7 @@ private func buildPublisherScope(
       "-c", "core.fsmonitor=false",
       "-c", "core.hooksPath=/dev/null",
       "-C", canonicalCandidate,
-      "fetch", "https://github.com/freed-project/freed.git",
+      "fetch", "https://github.com/terran-labs/freed.git",
       "refs/heads/\(base):refs/remotes/origin/\(base)",
     ],
     directory: canonicalCandidate,
@@ -862,7 +862,7 @@ private func buildPublisherScope(
   }
   return PublisherScope(
     schemaVersion: 2,
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     worktree: canonicalCandidate,
     branch: branch,
     base: base,

@@ -247,7 +247,7 @@ export function activateReleaseTagPublisher({
     schemaVersion: 1,
     purpose: "freed-release-tag-publisher-binding",
     status: "active",
-    repo: "freed-project/freed",
+    repo: "terran-labs/freed",
     appId: identity.appId,
     appSlug: identity.appSlug,
     publisherPath: dependencies.hostPath,

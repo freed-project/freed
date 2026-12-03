@@ -141,7 +141,7 @@ test("rejects a partial updater manifest", () => {
 test("normalizes draft asset URLs to the published release tag", () => {
   const assets = updaterAssets("26.4.2305");
   assets[0].browser_download_url =
-    "https://github.com/freed-project/freed/releases/download/untagged-1cf3faa3e92222d94ef1/Freed_26.4.2305_aarch64.app.tar.gz";
+    "https://github.com/terran-labs/freed/releases/download/untagged-1cf3faa3e92222d94ef1/Freed_26.4.2305_aarch64.app.tar.gz";
   const manifest = generateLatestManifest({
     release: {
       tag_name: "v26.4.2305",
@@ -152,6 +152,6 @@ test("normalizes draft asset URLs to the published release tag", () => {
 
   assert.equal(
     manifest.platforms["darwin-aarch64"].url,
-    "https://github.com/freed-project/freed/releases/download/v26.4.2305/Freed_26.4.2305_aarch64.app.tar.gz",
+    "https://github.com/terran-labs/freed/releases/download/v26.4.2305/Freed_26.4.2305_aarch64.app.tar.gz",
   );
 });

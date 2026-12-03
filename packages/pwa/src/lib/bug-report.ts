@@ -21,7 +21,7 @@ import type { BugReportingConfig } from "@freed/ui/context";
 import { getCloudProvider } from "./sync";
 import { useAppStore } from "./store";
 
-const GITHUB_REPO = "freed-project/freed";
+const GITHUB_REPO = "terran-labs/freed";
 const SUPPORT_EMAIL = "support@freed.wtf";
 const APP_NAME = "Freed";
 

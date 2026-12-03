@@ -16,7 +16,7 @@ import {
 
 const OPTIONS = Object.freeze({
   branch: "dev",
-  repository: "freed-project/freed",
+  repository: "terran-labs/freed",
   sha: "a".repeat(40),
   workflow: "ci.yml",
 });
@@ -31,7 +31,7 @@ function run(overrides = {}) {
     status: "completed",
     conclusion: "success",
     updated_at: "2026-07-27T20:00:00Z",
-    html_url: "https://github.com/freed-project/freed/actions/runs/42",
+    html_url: "https://github.com/terran-labs/freed/actions/runs/42",
     ...overrides,
   };
 }
@@ -39,7 +39,7 @@ function run(overrides = {}) {
 test("parseArgs requires an exact commit and workflow identity", () => {
   assert.deepEqual(
     parseArgs([
-      "--repo=freed-project/freed",
+      "--repo=terran-labs/freed",
       `--sha=${OPTIONS.sha}`,
       "--branch=dev",
       "--workflow=ci.yml",
@@ -236,7 +236,7 @@ test("fetchWorkflowRuns binds the request to the reviewed workflow, branch, and 
   assert.equal(result, payload);
   assert.equal(
     requested.url.pathname,
-    "/repos/freed-project/freed/actions/workflows/ci.yml/runs",
+    "/repos/terran-labs/freed/actions/workflows/ci.yml/runs",
   );
   assert.equal(requested.url.searchParams.get("branch"), "dev");
   assert.equal(requested.url.searchParams.get("event"), "push");
@@ -254,5 +254,5 @@ test("fetchWorkflowRuns binds the request to the reviewed workflow, branch, and 
     },
   });
   assert.equal(receipt.runId, 42);
-  assert.equal(requests[1], "/repos/freed-project/freed/actions/runs/42/attempts/1/jobs");
+  assert.equal(requests[1], "/repos/terran-labs/freed/actions/runs/42/attempts/1/jobs");
 });

@@ -1,7 +1,7 @@
 # Private Vulnerability Reporting
 
 Freed can send a user-initiated vulnerability report from Freed Desktop or the
-PWA to the private vulnerability inbox for `freed-project/freed`.
+PWA to the private vulnerability inbox for `terran-labs/freed`.
 
 ## Data flow
 
@@ -26,7 +26,7 @@ One explicit click produces at most one GitHub advisory request.
 
 ## GitHub App
 
-Use a dedicated GitHub App installed only on `freed-project/freed`. Grant only
+Use a dedicated GitHub App installed only on `terran-labs/freed`. Grant only
 the repository permission `Repository security advisories: Read and write`.
 Do not grant organization permissions, contents access, issues access, or
 webhook delivery.
