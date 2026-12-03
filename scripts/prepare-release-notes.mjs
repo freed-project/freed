@@ -901,7 +901,7 @@ export async function collectReleaseEntries(
       let associations;
       try {
         associations = await requestJson(
-          `${GITHUB_API}/repos/freed-project/freed/commits/${sha}/pulls?per_page=${PR_ASSOCIATION_PAGE_SIZE}&page=${page}`,
+          `${GITHUB_API}/repos/terran-labs/freed/commits/${sha}/pulls?per_page=${PR_ASSOCIATION_PAGE_SIZE}&page=${page}`,
           requestHeaders,
         );
       } catch (cause) {
@@ -914,12 +914,12 @@ export async function collectReleaseEntries(
         if (
           pull?.merge_commit_sha !== sha ||
           !pull.merged_at || !Number.isFinite(Date.parse(pull.merged_at)) ||
-          pull.base?.repo?.full_name !== "freed-project/freed" ||
+          pull.base?.repo?.full_name !== "terran-labs/freed" ||
           !(pull.base.ref === "dev" || (channel === "production" && pull.base.ref === "main"))
         ) continue;
         if (
           !Number.isSafeInteger(pull.number) || pull.number <= 0 ||
-          pull.html_url !== `https://github.com/freed-project/freed/pull/${pull.number}`
+          pull.html_url !== `https://github.com/terran-labs/freed/pull/${pull.number}`
         ) {
           throw new Error(`Invalid merged PR identity for ${sha}.`);
         }

@@ -24,7 +24,7 @@ import type { BugReportingConfig } from "@freed/ui/context";
 import { useAppStore } from "./store";
 import type { NormalizedLocalSnapshotSummary } from "./sqlite-library";
 
-const GITHUB_REPO = "freed-project/freed";
+const GITHUB_REPO = "terran-labs/freed";
 const SUPPORT_EMAIL = "support@freed.wtf";
 const PRIVATE_REPORT_ENDPOINT =
   import.meta.env.VITE_PRIVATE_VULNERABILITY_REPORT_URL ||

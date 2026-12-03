@@ -465,10 +465,10 @@ const provenanceSha = "2721d818f6bd5e6fdd62203bb07e9fc761f4f2cf";
 function mergedProvenancePull(overrides = {}) {
   return {
     number: 2163,
-    html_url: "https://github.com/freed-project/freed/pull/2163",
+    html_url: "https://github.com/terran-labs/freed/pull/2163",
     merge_commit_sha: provenanceSha,
     merged_at: "2026-10-07T01:00:00Z",
-    base: { ref: "dev", repo: { full_name: "freed-project/freed" } },
+    base: { ref: "dev", repo: { full_name: "terran-labs/freed" } },
     title: "feat: repair release admission",
     body: "## What changed\n\n- Release admission uses the exact source.",
     ...overrides,
@@ -490,7 +490,7 @@ test("release provenance resolves a merged squash without a subject suffix", asy
       return [mergedProvenancePull()];
     } },
   );
-  assert.deepEqual(calls, [`https://api.github.com/repos/freed-project/freed/commits/${provenanceSha}/pulls?per_page=100&page=1`]);
+  assert.deepEqual(calls, [`https://api.github.com/repos/terran-labs/freed/commits/${provenanceSha}/pulls?per_page=100&page=1`]);
   assert.deepEqual(result.prNumbers, [2163]);
   assert.equal(result.entries[0].prNumber, 2163);
   assert.equal(result.entries[0].title, "Repair release admission");
@@ -501,8 +501,8 @@ test("release provenance ignores suffix guesses and mismatched commit, repositor
   for (const [name, overrides] of [
     ["commit", { merge_commit_sha: "a".repeat(40) }],
     ["repository", { base: { ref: "dev", repo: { full_name: "other/freed" } } }],
-    ["lane", { base: { ref: "www", repo: { full_name: "freed-project/freed" } } }],
-    ["production lane in dev", { base: { ref: "main", repo: { full_name: "freed-project/freed" } } }],
+    ["lane", { base: { ref: "www", repo: { full_name: "terran-labs/freed" } } }],
+    ["production lane in dev", { base: { ref: "main", repo: { full_name: "terran-labs/freed" } } }],
     ["unmerged", { merged_at: null }],
     ["missing", null],
   ]) {
@@ -525,7 +525,7 @@ test("release provenance stops on unavailable, malformed or ambiguous authoritat
   await assert.rejects(collectProvenance([mergedProvenancePull({ html_url: "https://github.com/other/freed/pull/2163" })]), /Invalid merged PR identity/);
   await assert.rejects(collectProvenance([
     mergedProvenancePull(),
-    mergedProvenancePull({ number: 2164, html_url: "https://github.com/freed-project/freed/pull/2164" }),
+    mergedProvenancePull({ number: 2164, html_url: "https://github.com/terran-labs/freed/pull/2164" }),
   ]), /Ambiguous merged PR association/);
 });
 
@@ -554,7 +554,7 @@ test("release provenance paginates, deduplicates immutable lookups and bounds to
 test("production provenance accepts exact dev and main merges but excludes website merges", async () => {
   for (const lane of ["dev", "main", "www"]) {
     const result = await collectProvenance([mergedProvenancePull({
-      base: { ref: lane, repo: { full_name: "freed-project/freed" } },
+      base: { ref: lane, repo: { full_name: "terran-labs/freed" } },
     })], { channel: "production" });
     assert.deepEqual(result.prNumbers, lane === "www" ? [] : [2163]);
   }
